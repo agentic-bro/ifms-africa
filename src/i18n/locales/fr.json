@@ -1,0 +1,4027 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "ourOffers": "Nos Offres",
+    "diagnosticFlash": "Diagnostic Flash",
+    "auditComplet": "Audit Complet",
+    "auditContamination": "Audit Contamination",
+    "oilAnalysis": "Analyses d'huile",
+    "accompagnement": "Accompagnement",
+    "formation": "Formation certifiante",
+    "recrutement": "Recrutement technique",
+    "sectors": "Secteurs",
+    "about": "À propos",
+    "methodology": "Méthodologie",
+    "certification": "Certification IFMS",
+    "ourTools": "Nos Outils",
+    "mission": "Mission & Équipe",
+    "contact": "Contact",
+    "ourSystem": "Notre Système",
+    "interventionLevels": "Niveaux d'Intervention",
+    "fleetMaintainerPro": "Fleet Maintainer Pro",
+    "solutions": "Solutions",
+    "services": "Services",
+    "whyIfms": "Pourquoi IFMS ?",
+    "contactUs": "Nous contacter",
+    "requestDemo": "Demander une démo",
+    "requestDiagnostic": "Demander un diagnostic"
+  },
+  "services": {
+    "consulting": "Consulting & Audit",
+    "consultingFull": "Consulting & Audit – Flotte, Garage, Maintenance & HSE",
+    "fleetManagement": "Fleet Management",
+    "recruitment": "Recrutement & Formation",
+    "mechanical": "Services Mécaniques",
+    "spareParts": "Spare Parts",
+    "rental": "Rental"
+  },
+  "footer": {
+    "companyDescription": "Expert en gestion de flotte, maintenance, formation et recrutement technique pour les secteurs exigeants : ONG, industrie, BTP, mines et transport.",
+    "ourServices": "Nos Services",
+    "ourPlatforms": "Nos Plateformes",
+    "platformsDescription": "Accédez à nos plateformes en ligne",
+    "platformSkillsAcademy": "IFMS Skills Academy",
+    "platformTalent": "IFMS Talent",
+    "contact": "Contact",
+    "legalNotice": "Mentions légales",
+    "privacy": "Politique de confidentialité",
+    "terms": "CGU",
+    "allRights": "Tous droits réservés.",
+    "whatsapp": "Disponibles également sur WhatsApp"
+  },
+  "home": {
+    "hero": {
+      "subtitle": "Expert Fleet Management",
+      "title": "VOTRE PARTENAIRE POUR LA GESTION DE FLOTTE",
+      "description": "IFMS accompagne les organisations dans la gestion, la maintenance et l'optimisation de leurs flottes de véhicules et équipements dans les environnements les plus exigeants."
+    },
+    "discoverServices": "Découvrir nos services",
+    "services": {
+      "subtitle": "Nos Expertises",
+      "title": "DES SOLUTIONS COMPLÈTES POUR VOTRE FLOTTE"
+    },
+    "platforms": {
+      "subtitle": "Nos Plateformes",
+      "title": "DES OUTILS DIGITAUX À VOTRE SERVICE",
+      "description": "Accédez à nos plateformes spécialisées pour gérer vos besoins de manière autonome."
+    },
+    "experience": {
+      "title": "UNE EXPERTISE TERRAIN RECONNUE",
+      "description": "Depuis notre création, nous accompagnons des organisations dans les environnements les plus exigeants.",
+      "countries": "Présence panafricaine",
+      "vehicles": "Véhicules accompagnés",
+      "experts": "Experts terrain",
+      "sectors": "Secteurs d'activité"
+    },
+    "cta": {
+      "title": "PRÊT À OPTIMISER VOTRE FLOTTE ?",
+      "description": "Contactez nos experts pour un audit gratuit de votre flotte ou pour discuter de vos besoins."
+    },
+    "transition": {
+      "subtitle": "Transition Énergétique & Mobilité",
+      "title": "PRÉPARER L'AVENIR, SÉCURISER LE PRÉSENT",
+      "description": "IFMS accompagne les organisations africaines dans leur transition vers des solutions énergétiques durables et la mobilité électrique, tout en garantissant la continuité opérationnelle.",
+      "items": [
+        {
+          "icon": "Zap",
+          "title": "Continuité énergétique",
+          "description": "Pilotage et maintenance des groupes électrogènes et systèmes de production d'énergie pour garantir la fiabilité de vos sites."
+        },
+        {
+          "icon": "Sun",
+          "title": "Transition hybride",
+          "description": "Accompagnement technique vers l'intégration de solutions hybrides diesel/solaire, sans vendre ni installer d'équipements."
+        },
+        {
+          "icon": "Car",
+          "title": "Mobilité électrique",
+          "description": "Préparation des flottes à l'électrification progressive : diagnostic, gestion technique et maintenance des véhicules électriques."
+        }
+      ],
+      "disclaimer": "IFMS intervient comme partenaire technique de fiabilité – nous n'installons ni ne vendons d'équipements solaires ou de bornes de recharge.",
+      "learnMore": "Découvrir nos services"
+    },
+    "requestAudit": "Demander un audit",
+    "serviceDescriptions": {
+      "consulting": "Audit flotte, ateliers et équipements énergétiques pour optimiser vos coûts et sécuriser la continuité opérationnelle.",
+      "fleetManagement": "Gestion complète de votre flotte et équipements critiques : maintenance, carburant, chauffeurs, groupes électrogènes et reporting via Fleet Maintainer Pro.",
+      "recruitment": "Recrutement de techniciens qualifiés et formations techniques adaptées à vos besoins spécifiques.",
+      "mechanical": "Interventions de maintenance sur véhicules, engins et groupes électrogènes directement sur vos sites d'exploitation.",
+      "spareParts": "Approvisionnement en pièces détachées de qualité avec traçabilité garantie.",
+      "rental": "Location de véhicules et équipements adaptés à vos projets et contraintes terrain."
+    },
+    "learnMore": "En savoir plus"
+  },
+  "consulting": {
+    "hero": {
+      "subtitle": "Consulting & Audit – Flotte, Garage, Maintenance & HSE",
+      "title": "STRUCTUREZ ET SÉCURISEZ VOTRE FLOTTE",
+      "description": "Vous souhaitez structurer, auditer et sécuriser durablement la gestion de votre flotte, de vos garages et de votre maintenance ?"
+    },
+    "requestAudit": "Demander un audit IFMS",
+    "contactIfms": "Contacter IFMS",
+    "positioning": {
+      "text": "IFMS ne se limite pas à constater les dysfonctionnements. Nous aidons nos clients à décider, agir et améliorer durablement leurs performances, grâce à une méthodologie d'audit propriétaire, structurée et orientée résultats."
+    },
+    "approach": {
+      "subtitle": "Notre Approche",
+      "title": "UNE MÉTHODOLOGIE D'AUDIT STRUCTURÉE ET ÉPROUVÉE",
+      "description": "Audit basé sur des critères objectifs et mesurables, avec un scoring normalisé permettant benchmark et priorisation.",
+      "scopeLabel": "Socle d'audit obligatoire",
+      "optionalLabel": "Module additionnel",
+      "pillars": {
+        "fleet": {
+          "title": "Flotte",
+          "description": "Disponibilité, utilisation, maintenance"
+        },
+        "garage": {
+          "title": "Garage / Atelier",
+          "description": "Outils, compétences, organisation"
+        },
+        "organization": {
+          "title": "Organisation",
+          "description": "Processus, pilotage, gouvernance"
+        },
+        "hse": {
+          "title": "HSE",
+          "description": "Sécurité, conformité, prévention des risques"
+        },
+        "energy": {
+          "title": "Énergie",
+          "description": "Module additionnel — Consommation, carburant, groupes électrogènes",
+          "optional": true
+        }
+      },
+      "keyPoints": [
+        "Scoring normalisé IFMS",
+        "Restitution claire pour direction et équipes opérationnelles"
+      ]
+    },
+    "offers": {
+      "subtitle": "Nos Offres",
+      "title": "NOS OFFRES IFMS",
+      "pricingNote": "Les tarifs peuvent être ajustés selon le périmètre, la taille de la flotte et le contexte pays.",
+      "credibility": [
+        "Méthodologie IFMS éprouvée",
+        "Indicateurs mesurables & KPI",
+        "Restitution claire pour direction & équipes terrain"
+      ],
+      "essential": {
+        "name": "IFMS ESSENTIEL",
+        "tagline": "Voir clair et décider",
+        "description": "Audit stratégique couvrant le socle obligatoire (Flotte, Garage, Organisation, HSE) pour obtenir une vision fiable de la situation actuelle et des priorités d'amélioration.",
+        "includes": [
+          "Audit Flotte & Garage",
+          "Checklists IFMS standardisées",
+          "Scoring par pilier",
+          "Constat structuré par gravité",
+          "Rapport PDF stratégique IFMS",
+          "Synthèse exécutive"
+        ],
+        "duration": "5 à 10 jours",
+        "price": "À partir de 1 500 €",
+        "cta": "Lancer un audit Essentiel"
+      },
+      "advanced": {
+        "name": "IFMS AVANCÉ",
+        "tagline": "Corriger et structurer",
+        "description": "Pour les organisations souhaitant transformer les constats d'audit en actions concrètes, priorisées et pilotables.",
+        "includes": [
+          "Tout IFMS Essentiel",
+          "Recommandations priorisées (impact / effort)",
+          "Plan d'action structuré (responsables, délais, KPI)",
+          "Restitution orale (présentiel ou visio)",
+          "Support post-audit"
+        ],
+        "duration": "2 à 4 semaines",
+        "price": "À partir de 3 500 €",
+        "cta": "Passer à l'offre Avancée"
+      },
+      "premium": {
+        "name": "IFMS PREMIUM",
+        "tagline": "Transformer et sécuriser",
+        "description": "Accompagnement stratégique et opérationnel dans la durée pour sécuriser la performance et la montée en maturité.",
+        "includes": [
+          "Tout IFMS Avancé",
+          "Accompagnement terrain",
+          "Suivi des indicateurs de performance",
+          "Coaching des équipes",
+          "Audit de clôture et comparaison Avant / Après"
+        ],
+        "duration": "3 à 6 mois",
+        "price": "Sur devis",
+        "cta": "Demander un accompagnement"
+      }
+    },
+    "additionalOptions": {
+      "subtitle": "Options Complémentaires",
+      "title": "OPTIONS COMPLÉMENTAIRES IFMS",
+      "optionX": {
+        "title": "Suivi Post-Audit & Tableau de Bord",
+        "objective": "Assurer la mise en œuvre effective des recommandations issues de l'audit.",
+        "content": [
+          "Suivi des indicateurs issus de l'audit IFMS",
+          "Comparaison Avant / Après",
+          "Tableaux de bord synthétiques",
+          "Restitution périodique (PDF + call)"
+        ],
+        "conditions": "Basé exclusivement sur les données de l'audit. Aucune nouvelle collecte lourde terrain.",
+        "price": "À partir de 300 € / mois (engagement minimum 3 mois)"
+      },
+      "optionY": {
+        "title": "Pré-audit Externalisation Maintenance",
+        "objective": "Préparer une décision éclairée avant toute externalisation de la maintenance.",
+        "content": [
+          "Analyse de maturité maintenance",
+          "Évaluation organisationnelle et technique",
+          "Analyse des coûts et ressources",
+          "Scénarios possibles (interne / mixte / externalisé)",
+          "Recommandation stratégique IFMS"
+        ],
+        "note": "IFMS ne réalise pas l'exploitation de la maintenance dans cette option. Il s'agit exclusivement d'un audit et d'un cadrage stratégique.",
+        "price": "Sur devis"
+      }
+    },
+    "cta": {
+      "title": "STRUCTUREZ ET SÉCURISEZ VOTRE FLOTTE",
+      "description": "Vous souhaitez structurer et sécuriser la gestion de votre flotte ?",
+      "requestAudit": "Demander un audit",
+      "contactUs": "Contacter IFMS"
+    }
+  },
+  "audit": {
+    "hero": {
+      "subtitle": "Demande d'Audit",
+      "title": "DEMANDEZ VOTRE AUDIT IFMS",
+      "description": "Complétez ce formulaire pour initier votre demande d'audit. Notre équipe vous contactera dans les meilleurs délais pour affiner le périmètre et planifier l'intervention."
+    },
+    "packSelection": {
+      "subtitle": "Étape 1",
+      "title": "CHOISISSEZ VOTRE OFFRE",
+      "recommended": "Recommandé"
+    },
+    "form": {
+      "subtitle": "Étape 2",
+      "title": "VOS INFORMATIONS",
+      "description": "Renseignez vos coordonnées et le contexte de votre demande. Ces informations nous permettront de préparer un premier échange personnalisé.",
+      "selectedPack": "Offre sélectionnée :",
+      "fields": {
+        "lastName": "Nom",
+        "firstName": "Prénom",
+        "position": "Fonction",
+        "positionPlaceholder": "Ex: Directeur Logistique, Fleet Manager...",
+        "email": "Email professionnel",
+        "phone": "Téléphone",
+        "company": "Entreprise / Organisation",
+        "fleetSize": "Taille de votre flotte",
+        "selectFleetSize": "Sélectionnez une option",
+        "vehicles": "véhicules",
+        "sector": "Secteur d'activité",
+        "selectSector": "Sélectionnez votre secteur",
+        "sectors": {
+          "ngo": "ONG / Humanitaire",
+          "industry": "Industrie",
+          "construction": "BTP / Construction",
+          "transport": "Transport / Logistique",
+          "mining": "Mines / Extraction",
+          "other": "Autre"
+        },
+        "country": "Pays d'intervention",
+        "countryPlaceholder": "Ex: Côte d'Ivoire, RDC, Mali...",
+        "context": "Contexte de votre demande (optionnel)",
+        "contextPlaceholder": "Décrivez brièvement votre situation actuelle, vos enjeux ou vos attentes concernant cet audit..."
+      },
+      "submit": "Envoyer ma demande d'audit",
+      "submitting": "Envoi en cours...",
+      "privacy": "Vos données sont traitées conformément à notre politique de confidentialité.",
+      "successTitle": "Demande envoyée !",
+      "successMessage": "Notre équipe vous contactera sous 48 heures pour affiner votre demande et planifier l'intervention."
+    },
+    "info": {
+      "methodology": {
+        "title": "Méthodologie IFMS",
+        "description": "Un audit structuré basé sur des critères objectifs et mesurables."
+      },
+      "team": {
+        "title": "Équipe expérimentée",
+        "description": "Des auditeurs terrain avec une expertise multi-sectorielle."
+      },
+      "results": {
+        "title": "Résultats actionnables",
+        "description": "Des recommandations priorisées et un plan d'action concret."
+      }
+    },
+    "benefits": {
+      "title": "Ce que vous obtiendrez :",
+      "items": [
+        "Vision claire et factuelle de votre situation",
+        "Scoring normalisé par pilier d'évaluation",
+        "Constats structurés par niveau de gravité",
+        "Recommandations priorisées par impact",
+        "Rapport PDF stratégique IFMS"
+      ]
+    }
+  },
+  "whyIfms": {
+    "hero": {
+      "subtitle": "Pourquoi IFMS ?",
+      "title": "IFMS, BIEN PLUS QU'UN AUDIT",
+      "description": "Nous aidons les organisations à maîtriser leurs flottes, garages et systèmes énergétiques grâce à une méthodologie structurée, orientée performance et durabilité.",
+      "ctaPrimary": "Demander un audit IFMS",
+      "ctaSecondary": "Échanger avec un expert IFMS"
+    },
+    "problem": {
+      "subtitle": "Le Constat",
+      "title": "POURQUOI LES AUDITS CLASSIQUES ÉCHOUENT SOUVENT",
+      "points": [
+        "Constats sans priorisation ni hiérarchisation des urgences",
+        "Rapports techniques non exploitables par la direction",
+        "Aucune vision globale flotte / garage / organisation / HSE",
+        "Peu ou pas de plan d'action réaliste et pilotable",
+        "Aucun accompagnement après l'audit"
+      ],
+      "conclusion": "Un audit sans décision est un coût. IFMS transforme l'audit en levier de pilotage."
+    },
+    "difference": {
+      "subtitle": "Notre Approche",
+      "title": "CE QUI DISTINGUE IFMS",
+      "points": [
+        {
+          "title": "Méthodologie propriétaire IFMS",
+          "description": "4 piliers obligatoires (Flotte, Garage, Organisation, HSE) + module Énergie optionnel."
+        },
+        {
+          "title": "Scoring normalisé",
+          "description": "Indicateurs comparables permettant benchmark et suivi dans le temps."
+        },
+        {
+          "title": "Priorisation par impact / effort",
+          "description": "Identification des quick-wins et des actions structurantes."
+        },
+        {
+          "title": "Rapport stratégique",
+          "description": "Synthèse lisible par la direction générale et actionnable."
+        },
+        {
+          "title": "Plan d'action opérationnel",
+          "description": "Responsables, délais, KPI définis pour chaque recommandation."
+        },
+        {
+          "title": "Accompagnement terrain",
+          "description": "Possibilité de suivi et coaching sur la durée."
+        }
+      ],
+      "statement": "IFMS est un cabinet de conseil, pas un simple prestataire."
+    },
+    "methodology": {
+      "subtitle": "Notre Méthodologie",
+      "title": "LE SOCLE D'ÉVALUATION IFMS",
+      "description": "4 piliers obligatoires couvrant l'ensemble des dimensions critiques, plus un module Énergie activable selon vos besoins.",
+      "scopeLabel": "Socle obligatoire",
+      "optionalLabel": "Module additionnel",
+      "pillars": [
+        {
+          "title": "Flotte",
+          "description": "Disponibilité, utilisation, maintenance préventive et curative."
+        },
+        {
+          "title": "Garage / Atelier",
+          "description": "Outils, compétences, organisation et aménagement."
+        },
+        {
+          "title": "Organisation",
+          "description": "Processus, pilotage, gouvernance et flux d'information."
+        },
+        {
+          "title": "HSE",
+          "description": "Sécurité, conformité réglementaire, prévention des risques."
+        }
+      ],
+      "optionalModule": {
+        "title": "Énergie",
+        "description": "Consommation, carburant, groupes électrogènes et efficience. Module additionnel sur chiffrage dédié.",
+        "badge": "Optionnel"
+      }
+    },
+    "offers": {
+      "subtitle": "Nos Offres",
+      "title": "QUELLE OFFRE IFMS EST FAITE POUR VOUS ?",
+      "recommended": "Recommandé",
+      "idealFor": "Idéal si :",
+      "items": [
+        {
+          "name": "IFMS ESSENTIEL",
+          "tagline": "Comprendre, prioriser, décider",
+          "pack": "essential",
+          "situations": [
+            "Vous avez besoin d'une vision claire de votre situation",
+            "Vous devez justifier un investissement ou un changement",
+            "Vous souhaitez identifier rapidement les priorités"
+          ],
+          "cta": "Choisir Essentiel"
+        },
+        {
+          "name": "IFMS AVANCÉ",
+          "tagline": "Corriger, structurer, piloter",
+          "pack": "advanced",
+          "situations": [
+            "Vous voulez transformer les constats en actions concrètes",
+            "Vous avez besoin d'un plan d'action structuré",
+            "Vous souhaitez un accompagnement post-audit"
+          ],
+          "cta": "Choisir Avancé"
+        },
+        {
+          "name": "IFMS PREMIUM",
+          "tagline": "Transformer durablement",
+          "pack": "premium",
+          "situations": [
+            "Vous visez une transformation profonde et durable",
+            "Vous souhaitez un accompagnement terrain sur plusieurs mois",
+            "Vous voulez mesurer les progrès avec un audit comparatif"
+          ],
+          "cta": "Choisir Premium"
+        }
+      ]
+    },
+    "trust": {
+      "subtitle": "Notre Expertise",
+      "title": "UNE EXPERTISE TERRAIN RECONNUE",
+      "points": [
+        {
+          "value": "5",
+          "label": "Domaines d'expertise"
+        },
+        {
+          "value": "Multi-pays",
+          "label": "Présence africaine"
+        },
+        {
+          "value": "3",
+          "label": "Outils propriétaires"
+        }
+      ],
+      "description": "Cabinet créé en Côte d'Ivoire avec une vocation panafricaine, IFMS accompagne ONG, industries, mines, BTP et transport dans les environnements les plus exigeants."
+    },
+    "cta": {
+      "title": "PRÊT À PRENDRE DES DÉCISIONS ÉCLAIRÉES ?",
+      "description": "Contactez nos experts pour échanger sur vos enjeux et découvrir comment IFMS peut vous accompagner.",
+      "primary": "Demander un audit",
+      "secondary": "Contacter un expert"
+    }
+  },
+  "fleetManagement": {
+    "hero": {
+      "subtitle": "Fleet Maintainer Pro v2.5",
+      "title": "PLATEFORME INTELLIGENTE DE GESTION DE FLOTTE",
+      "description": "Gérez votre flotte, anticipez vos coûts, optimisez votre maintenance. Fleet Maintainer Pro centralise la gestion de vos véhicules, équipements et opérations."
+    },
+    "tagline": "Gérez votre flotte, anticipez vos coûts, optimisez votre maintenance",
+    "problems": {
+      "subtitle": "Les Défis",
+      "title": "LES 5 PROBLÈMES QUE NOUS RÉSOLVONS",
+      "items": [
+        "Manque de visibilité sur l'état réel de la flotte et des équipements",
+        "Coûts de maintenance imprévisibles et mal maîtrisés",
+        "Absence de planification préventive structurée",
+        "Données dispersées entre fichiers Excel, emails et papier",
+        "Impossibilité de piloter la performance avec des indicateurs fiables"
+      ]
+    },
+    "blocks": {
+      "subtitle": "Modules Fonctionnels",
+      "title": "LES 6 BLOCS FONCTIONNELS",
+      "description": "Une plateforme modulaire couvrant l'ensemble de vos besoins opérationnels.",
+      "items": [
+        {
+          "title": "Gestion Parc & Opérations",
+          "description": "Suivi complet de vos assets, sites, entreprises, utilisateurs, dépôts et jobs opérationnels."
+        },
+        {
+          "title": "Gestion Stocks & Achats",
+          "description": "Gestion des pièces détachées, approvisionnement, suivi des commandes et niveaux de stock."
+        },
+        {
+          "title": "Fleet Management",
+          "description": "Gestion du carburant (mobilité et production), chauffeurs, TCO et suivi énergétique global."
+        },
+        {
+          "title": "Maintenance Préventive Intelligente",
+          "description": "Familles d'équipements, plans de maintenance, tâches planifiées et planning automatisé."
+        },
+        {
+          "title": "Analyses & Reporting",
+          "description": "Tableaux de bord temps réel, KPIs de performance, rapports automatisés et export multi-format."
+        },
+        {
+          "title": "Configuration & Administration",
+          "description": "Paramétrage des référentiels, types d'arrêt, activités, shifts, jours fériés et droits utilisateurs."
+        }
+      ]
+    },
+    "validation": {
+      "subtitle": "Déploiement",
+      "title": "BLOCS DE VALIDATION",
+      "description": "Un système de voyants permet de suivre la progression de votre configuration.",
+      "items": [
+        {
+          "title": "Structure",
+          "description": "Entreprises, sites, utilisateurs créés",
+          "objective": "Base organisationnelle"
+        },
+        {
+          "title": "Référentiels",
+          "description": "Types arrêt, activités, shifts, jours fériés",
+          "objective": "Données de référence"
+        },
+        {
+          "title": "Opérationnel",
+          "description": "Assets, dépôts, au moins 1 job créé",
+          "objective": "Fonctionnel minimum"
+        },
+        {
+          "title": "Fleet Management",
+          "description": "Carburant, chauffeurs, TCO configuré",
+          "objective": "Modules avancés"
+        },
+        {
+          "title": "Maintenance Préventive",
+          "description": "Familles, plans, tâches, planning généré",
+          "objective": "Module préventif"
+        }
+      ]
+    },
+    "caseStudies": {
+      "subtitle": "Cas Clients",
+      "title": "ILS NOUS FONT CONFIANCE",
+      "description": "Découvrez comment Fleet Maintainer Pro s'adapte à tous les secteurs.",
+      "items": [
+        {
+          "name": "MédecinsAction International",
+          "sector": "ONG humanitaire",
+          "fleet": "80 véhicules 4×4",
+          "zones": "Mali, Niger, Burkina Faso"
+        },
+        {
+          "name": "TransEurope Logistics",
+          "sector": "Transport routier international",
+          "fleet": "150 camions + 200 semi-remorques",
+          "zones": "France, Benelux, Allemagne, Espagne"
+        },
+        {
+          "name": "BâtiPro Construction",
+          "sector": "BTP / Travaux Publics",
+          "fleet": "50 engins + 15 générateurs",
+          "zones": "Île-de-France, Normandie"
+        },
+        {
+          "name": "Métropole Grand Ouest",
+          "sector": "Collectivité locale",
+          "fleet": "120 véhicules",
+          "zones": "Agglomération (350 000 hab.)"
+        },
+        {
+          "name": "LocaTP Express",
+          "sector": "Location de matériel TP",
+          "fleet": "200 engins",
+          "zones": "Grand Sud (Toulouse, Montpellier, Bordeaux)"
+        }
+      ]
+    },
+    "pricing": {
+      "subtitle": "Tarification",
+      "title": "GRILLE TARIFAIRE TRANSPARENTE",
+      "description": "Facturation mensuelle, -20% en engagement annuel. Utilisateurs illimités inclus dans tous les plans.",
+      "tableHeaders": {
+        "assets": "Assets",
+        "price": "Prix/mois",
+        "perAsset": "Par asset",
+        "support": "Support",
+        "storage": "Stockage"
+      },
+      "includedTitle": "Inclus dans tous les plans",
+      "tiers": [
+        {
+          "range": "1 – 20 assets",
+          "price": "99 €/mois",
+          "perAsset": "4,95 €",
+          "support": "Standard",
+          "storage": "5 GB"
+        },
+        {
+          "range": "21 – 50 assets",
+          "price": "199 €/mois",
+          "perAsset": "3,98 €",
+          "support": "Standard",
+          "storage": "15 GB"
+        },
+        {
+          "range": "51 – 100 assets",
+          "price": "349 €/mois",
+          "perAsset": "3,49 €",
+          "support": "Premium",
+          "storage": "30 GB"
+        },
+        {
+          "range": "101 – 200 assets",
+          "price": "599 €/mois",
+          "perAsset": "2,99 €",
+          "support": "Premium",
+          "storage": "50 GB"
+        },
+        {
+          "range": "201 – 500 assets",
+          "price": "1 249 €/mois",
+          "perAsset": "2,49 €",
+          "support": "Enterprise",
+          "storage": "100 GB"
+        },
+        {
+          "range": "500+ assets",
+          "price": "Sur devis",
+          "perAsset": "< 2,00 €",
+          "support": "Enterprise",
+          "storage": "Illimité"
+        }
+      ],
+      "included": [
+        "Utilisateurs illimités",
+        "Mises à jour automatiques",
+        "Sauvegarde quotidienne",
+        "Chiffrement SSL/TLS",
+        "Support email",
+        "Guides intégrés",
+        "API REST",
+        "Import/Export Excel-CSV-PDF"
+      ],
+      "options": {
+        "title": "Options",
+        "items": [
+          {
+            "name": "Intégration GPS",
+            "price": "+29 €/mois (jusqu'à 50 assets)"
+          },
+          {
+            "name": "App mobile",
+            "price": "Incluse"
+          },
+          {
+            "name": "IA prédictive",
+            "price": "+99 €/mois"
+          },
+          {
+            "name": "Formation sur site",
+            "price": "800 €/jour"
+          },
+          {
+            "name": "Connecteur ERP",
+            "price": "Sur devis"
+          }
+        ]
+      }
+    },
+    "support": {
+      "subtitle": "Support & Accompagnement",
+      "labels": {
+        "email": "Email",
+        "phone": "Téléphone",
+        "training": "Formation",
+        "updates": "Mises à jour"
+      },
+      "title": "NIVEAUX DE SUPPORT",
+      "items": [
+        {
+          "plan": "Standard",
+          "note": "Inclus",
+          "email": "< 24h",
+          "phone": "Non",
+          "training": "1 session initiale",
+          "updates": "Automatique"
+        },
+        {
+          "plan": "Premium",
+          "note": "+50 €/mois",
+          "email": "< 4h",
+          "phone": "Oui (9h-18h)",
+          "training": "2 sessions/an + webinars",
+          "updates": "Automatique + prioritaire"
+        },
+        {
+          "plan": "Enterprise",
+          "note": "Sur devis",
+          "email": "< 1h",
+          "phone": "24/7",
+          "training": "Illimité + consultant dédié",
+          "updates": "Automatique + beta access"
+        }
+      ]
+    },
+    "audience": {
+      "subtitle": "Pour Qui ?",
+      "title": "À QUI S'ADRESSE FLEET MAINTAINER PRO ?",
+      "items": [
+        {
+          "title": "ONG & Organisations Internationales",
+          "description": "Flottes 4×4 en zones isolées nécessitant un suivi rigoureux."
+        },
+        {
+          "title": "Transport Routier",
+          "description": "Camions et semi-remorques avec suivi TCO et conformité."
+        },
+        {
+          "title": "BTP & Travaux Publics",
+          "description": "Engins de chantier, générateurs et gestion multi-sites."
+        },
+        {
+          "title": "Collectivités",
+          "description": "Véhicules de service, bennes, balayeuses et utilitaires."
+        },
+        {
+          "title": "Location de Matériel",
+          "description": "Parc locatif avec suivi de disponibilité et maintenance."
+        }
+      ]
+    },
+    "platform": {
+      "subtitle": "Outil Central",
+      "title": "FLEET MAINTAINER PRO",
+      "description": "Notre plateforme de gestion de flotte vous offre une visibilité complète en temps réel.",
+      "cardTitle": "Fleet Maintainer Pro",
+      "cardDescription": "L'outil de gestion de flotte nouvelle génération. Suivez vos véhicules, planifiez la maintenance et analysez vos coûts.",
+      "features": [
+        "Dashboard temps réel",
+        "Maintenance préventive intelligente",
+        "Gestion carburant & énergie",
+        "API REST & export multi-format"
+      ]
+    },
+    "testimonials": {
+      "subtitle": "Témoignages",
+      "title": "ILS NOUS FONT CONFIANCE",
+      "items": [
+        {
+          "quote": "Fleet Maintainer Pro nous a permis de réduire nos coûts de maintenance de 35 % en moins de 6 mois. La visibilité en temps réel sur notre flotte a changé notre façon de travailler.",
+          "name": "Amadou Diallo",
+          "role": "Directeur Logistique",
+          "company": "TransAfrik Logistics"
+        },
+        {
+          "quote": "Avant FMP, nous gérions 120 véhicules avec des fichiers Excel. Aujourd'hui, chaque actif est suivi, chaque maintenance planifiée. Nous avons divisé nos pannes imprévues par 3.",
+          "name": "Claire Mbarga",
+          "role": "Responsable Flotte",
+          "company": "ONG Santé Plus"
+        },
+        {
+          "quote": "L'accompagnement de l'équipe IFMS est exceptionnel. Le déploiement a été rapide et l'adoption par nos équipes terrain a été immédiate grâce à la formation incluse.",
+          "name": "Jean-Baptiste Koné",
+          "role": "DG Adjoint",
+          "company": "BTP Sahel Construction"
+        }
+      ]
+    },
+    "cta": {
+      "title": "FLEET MAINTAINER PRO AU SERVICE DE VOTRE PERFORMANCE",
+      "description": "Discutons de vos enjeux de flotte et de maintenance. Nos consultants vous présenteront comment FMP s'intègre dans un accompagnement global IFMS."
+    },
+    "discoverFMP": "Discuter de votre projet",
+    "seeAccompagnement": "Voir l'accompagnement IFMS",
+    "requestDemo": "Demander une démo FMP"
+  },
+  "demo": {
+    "hero": {
+      "subtitle": "Demande de Démo",
+      "title": "DÉCOUVREZ FLEET MAINTAINER PRO",
+      "description": "Planifiez une démo guidée et personnalisée avec nos experts pour découvrir comment optimiser la gestion de votre flotte."
+    },
+    "features": {
+      "subtitle": "Ce que vous découvrirez",
+      "title": "UNE DÉMO ADAPTÉE À VOS BESOINS",
+      "items": [
+        "Présentation complète de la plateforme",
+        "Démonstration sur vos cas d'usage",
+        "Réponses à toutes vos questions",
+        "Proposition d'offre personnalisée"
+      ]
+    },
+    "steps": {
+      "subtitle": "Comment ça marche",
+      "title": "LE PROCESSUS DE DÉMO",
+      "items": [
+        {
+          "title": "Remplissez le formulaire",
+          "description": "Partagez-nous quelques informations sur votre flotte et vos besoins."
+        },
+        {
+          "title": "Échange préparatoire",
+          "description": "Un expert vous contacte pour comprendre vos enjeux et préparer la démo."
+        },
+        {
+          "title": "Démo personnalisée",
+          "description": "Session guidée de 45 minutes adaptée à votre secteur et vos besoins."
+        }
+      ]
+    },
+    "form": {
+      "subtitle": "Formulaire",
+      "title": "DEMANDEZ VOTRE DÉMO",
+      "description": "Remplissez ce formulaire et notre équipe vous contactera sous 24 heures pour planifier votre démo.",
+      "fields": {
+        "lastName": "Nom",
+        "firstName": "Prénom",
+        "email": "Email professionnel",
+        "phone": "Téléphone",
+        "company": "Entreprise / Organisation",
+        "fleetSize": "Taille de votre flotte",
+        "selectFleetSize": "Sélectionnez une option",
+        "vehicles": "véhicules",
+        "sector": "Secteur d'activité",
+        "selectSector": "Sélectionnez votre secteur",
+        "sectors": {
+          "ngo": "ONG / Humanitaire",
+          "industry": "Industrie",
+          "construction": "BTP / Construction",
+          "transport": "Transport / Logistique",
+          "mining": "Mines / Extraction",
+          "other": "Autre"
+        },
+        "needs": "Décrivez vos besoins (optionnel)",
+        "needsPlaceholder": "Parlez-nous de vos enjeux actuels, vos objectifs, ou vos questions..."
+      },
+      "submit": "Demander ma démo gratuite",
+      "submitting": "Envoi en cours...",
+      "pricing": "Tarification sur devis – Démo incluse",
+      "successTitle": "Demande envoyée !",
+      "successMessage": "Notre équipe vous contactera sous 24 heures pour planifier votre démo."
+    },
+    "context": {
+      "badgeLabel": "Demande de démo",
+      "reassurance": "Vous êtes au bon endroit. Notre équipe préparera une démo ciblée sur cet outil.",
+      "tools": {
+        "audit-hub": "IFMS Audit Hub",
+        "fleet-maintainer": "Fleet Maintainer Pro"
+      }
+    },
+    "info": {
+      "duration": {
+        "title": "Durée : 45 minutes",
+        "description": "Une session complète pour découvrir toutes les fonctionnalités."
+      },
+      "personalized": {
+        "title": "100% personnalisée",
+        "description": "Démo adaptée à votre secteur et vos enjeux spécifiques."
+      },
+      "contact": {
+        "title": "Suivi personnalisé",
+        "description": "Un interlocuteur dédié pour répondre à toutes vos questions."
+      }
+    }
+  },
+  "recruitment": {
+    "hero": {
+      "subtitle": "Recrutement & Formation",
+      "title": "TALENTS ET COMPÉTENCES TECHNIQUES",
+      "description": "Recrutez les meilleurs profils techniques et développez les compétences de vos équipes avec nos solutions dédiées."
+    },
+    "talent": {
+      "subtitle": "Recrutement",
+      "title": "IFMS TALENT",
+      "description": "Notre plateforme de recrutement technique pour trouver les profils qualifiés dont vous avez besoin.",
+      "services": {
+        "title": "Nos Services de Recrutement",
+        "items": [
+          "Sourcing de profils techniques qualifiés",
+          "Évaluation des compétences terrain",
+          "Mise à disposition de personnel temporaire",
+          "Recrutement permanent",
+          "Intérim technique spécialisé",
+          "Gestion administrative du personnel"
+        ]
+      },
+      "profiles": {
+        "title": "Profils Disponibles",
+        "items": [
+          "Mécaniciens poids lourds",
+          "Électriciens auto",
+          "Chefs d'atelier",
+          "Gestionnaires de flotte",
+          "Logisticiens terrain",
+          "Coordinateurs maintenance"
+        ]
+      },
+      "cardTitle": "Plateforme IFMS Talent",
+      "cardDescription": "Accédez à notre vivier de talents techniques et trouvez les profils adaptés à vos besoins.",
+      "features": [
+        "Base de CV qualifiés",
+        "Recherche par compétences",
+        "Profils vérifiés",
+        "Mise en relation directe"
+      ],
+      "accessPlatform": "Accéder à IFMS Talent"
+    },
+    "academy": {
+      "subtitle": "Formation",
+      "title": "IFMS SKILLS ACADEMY",
+      "description": "Des formations techniques adaptées aux réalités terrain pour développer les compétences de vos équipes.",
+      "programs": {
+        "title": "Nos Programmes",
+        "items": [
+          "Mécanique poids lourds",
+          "Diagnostic électronique",
+          "Gestion de flotte",
+          "Sécurité atelier",
+          "Management d'équipe technique",
+          "Maintenance préventive"
+        ]
+      },
+      "methods": {
+        "title": "Méthodes de Formation",
+        "items": [
+          {
+            "title": "Présentiel",
+            "description": "Formations pratiques dans nos centres ou sur vos sites."
+          },
+          {
+            "title": "E-learning",
+            "description": "Modules en ligne accessibles 24/7 depuis notre plateforme."
+          },
+          {
+            "title": "Hybride",
+            "description": "Combinaison de théorie en ligne et pratique sur le terrain."
+          }
+        ]
+      },
+      "cardTitle": "IFMS Skills Academy",
+      "cardDescription": "Accédez à notre catalogue de formations et développez les compétences de vos équipes.",
+      "features": [
+        "Catalogue complet",
+        "Certifications",
+        "Suivi des apprenants",
+        "Formations sur mesure"
+      ],
+      "accessAcademy": "Accéder à l'Academy"
+    },
+    "cta": {
+      "title": "BESOIN DE RENFORCER VOS ÉQUIPES ?",
+      "description": "Contactez-nous pour discuter de vos besoins en recrutement ou en formation."
+    }
+  },
+  "mechanical": {
+    "hero": {
+      "subtitle": "Services Mécaniques",
+      "title": "INTERVENTIONS TERRAIN",
+      "description": "Des équipes techniques qualifiées pour intervenir sur vos véhicules, engins et équipements énergétiques directement sur site.",
+      "ctaPrimary": "Découvrir l'Audit Contamination",
+      "ctaSecondary": "Nous contacter"
+    },
+    "services": {
+      "subtitle": "Nos Interventions",
+      "title": "SERVICES DE MAINTENANCE TERRAIN",
+      "items": {
+        "preventive": {
+          "title": "Maintenance Préventive",
+          "description": "Programmes de maintenance planifiée pour maximiser la disponibilité de vos équipements et groupes électrogènes."
+        },
+        "curative": {
+          "title": "Maintenance Curative",
+          "description": "Interventions rapides pour remettre vos véhicules et équipements énergétiques en service."
+        },
+        "welding": {
+          "title": "Soudure Mobile",
+          "description": "Réparations de structures et châssis directement sur vos sites."
+        },
+        "bodywork": {
+          "title": "Tôlerie & Peinture",
+          "description": "Remise en état de carrosseries et protection contre la corrosion."
+        },
+        "energy": {
+          "title": "Équipements Énergétiques",
+          "description": "Maintenance des groupes électrogènes, dépannage et appui à la maintenabilité des systèmes hybrides."
+        }
+      }
+    },
+    "equipment": {
+      "subtitle": "Équipements",
+      "title": "TYPES D'ÉQUIPEMENTS PRIS EN CHARGE",
+      "items": [
+        "Véhicules légers (4x4, pick-up)",
+        "Poids lourds et camions",
+        "Engins de chantier",
+        "Groupes électrogènes et systèmes de production d'énergie",
+        "Équipements de manutention",
+        "Matériel de levage"
+      ]
+    },
+    "energyServices": {
+      "subtitle": "Services Énergie & Transition",
+      "title": "MAINTENANCE ÉNERGÉTIQUE & MOBILITÉ",
+      "description": "IFMS intervient sur vos équipements de production d'énergie et accompagne la transition vers la mobilité électrique – nous n'installons pas de centrales solaires ni de bornes de recharge.",
+      "items": [
+        "Maintenance préventive et curative des groupes électrogènes",
+        "Dépannage des systèmes de production d'énergie",
+        "Interventions sur équipements énergétiques associés",
+        "Appui à la maintenabilité des installations hybrides existantes",
+        "Appui technique sur flottes électriques existantes (hors installation)",
+        "Diagnostic et maintenance des véhicules électriques"
+      ]
+    },
+    "commitment": {
+      "subtitle": "Engagement",
+      "title": "QUALITÉ & SÉCURITÉ",
+      "items": [
+        {
+          "title": "Personnel Qualifié",
+          "description": "Techniciens formés et certifiés pour intervenir en toute sécurité."
+        },
+        {
+          "title": "Équipement Adapté",
+          "description": "Outillage professionnel et véhicules atelier équipés."
+        },
+        {
+          "title": "Traçabilité",
+          "description": "Rapports d'intervention détaillés et historique complet."
+        },
+        {
+          "title": "Réactivité",
+          "description": "Délais d'intervention optimisés selon vos urgences."
+        }
+      ]
+    },
+    "sectors": {
+      "subtitle": "Secteurs",
+      "title": "NOS DOMAINES D'INTERVENTION",
+      "items": {
+        "mining": {
+          "title": "Sites Miniers",
+          "description": "Maintenance des flottes et groupes électrogènes en environnement minier."
+        },
+        "construction": {
+          "title": "Chantiers BTP",
+          "description": "Interventions sur engins de chantier, véhicules et équipements énergétiques."
+        },
+        "industry": {
+          "title": "Sites Industriels",
+          "description": "Maintenance des véhicules, équipements de production et systèmes énergétiques."
+        }
+      }
+    },
+    "technicalReinforcement": {
+      "subtitle": "Renfort Technique Spécialisé",
+      "title": "CAPACITÉS TECHNIQUES TEMPORAIRES",
+      "description": "IFMS met à disposition des équipes techniques spécialisées pour renforcer temporairement les capacités des clients sur des projets mécaniques lourds et critiques, sous supervision et standards IFMS.",
+      "definition": "IFMS ne met pas à disposition des individus isolés, mais des capacités techniques temporaires structurées.",
+      "useCases": {
+        "subtitle": "Périmètre d'Intervention",
+        "title": "PROJETS ÉLIGIBLES",
+        "items": [
+          "Rebuild moteurs (engins, camions, groupes électrogènes)",
+          "Rebuild transmissions et composants majeurs",
+          "Overhaul groupes électrogènes",
+          "Arrêts techniques planifiés (shutdown)",
+          "Projets de maintenance lourde sur sites miniers ou industriels",
+          "Renfort ponctuel sur chantiers BTP lourds"
+        ]
+      },
+      "resources": {
+        "subtitle": "Ressources IFMS",
+        "title": "CE QUE NOUS FOURNISSONS",
+        "items": [
+          {
+            "title": "Mécaniciens Spécialisés",
+            "description": "Experts moteur, transmission et équipements énergétiques"
+          },
+          {
+            "title": "Électromécaniciens Qualifiés",
+            "description": "Profils certifiés pour interventions complexes"
+          },
+          {
+            "title": "Équipes Encadrées",
+            "description": "Supervision technique IFMS et respect des standards HSE"
+          },
+          {
+            "title": "Conformité Garantie",
+            "description": "Respect des procédures et exigences client"
+          }
+        ]
+      },
+      "sectors": {
+        "subtitle": "Secteurs Ciblés",
+        "title": "DOMAINES D'APPLICATION",
+        "items": [
+          {
+            "title": "Mines",
+            "description": "Priorité absolue – projets de maintenance lourde en environnement minier"
+          },
+          {
+            "title": "BTP Lourd",
+            "description": "Travaux publics et chantiers nécessitant des renforts techniques"
+          },
+          {
+            "title": "Industrie & Énergie",
+            "description": "Projets spécifiques sur sites industriels et systèmes énergétiques"
+          }
+        ],
+        "excluded": "ONG, besoins RH généralistes et missions non techniques exclus de ce périmètre."
+      },
+      "modalities": {
+        "subtitle": "Modalités",
+        "title": "CADRE D'INTERVENTION",
+        "items": [
+          "Mise à disposition à durée déterminée",
+          "Intervention par projet, lot ou période définie",
+          "Sous responsabilité technique IFMS",
+          "Intégration aux règles HSE et procédures du client"
+        ]
+      },
+      "talent": {
+        "title": "Lien avec IFMS Talent",
+        "description": "Les profils sont identifiés, évalués et qualifiés via IFMS TALENT. IFMS garantit la compétence, la supervision et la conformité des équipes mises à disposition."
+      }
+    },
+    "cta": {
+      "title": "BESOIN D'UNE INTERVENTION ?",
+      "description": "Contactez notre équipe technique pour planifier une intervention sur vos véhicules ou équipements énergétiques."
+    },
+    "requestIntervention": "Demander une intervention",
+    "requestReinforcement": "Demander un renfort technique"
+  },
+  "spareParts": {
+    "hero": {
+      "subtitle": "Pièces Détachées",
+      "title": "SPARE PARTS",
+      "description": "Approvisionnement en pièces détachées de qualité avec une logistique optimisée pour vos équipements et véhicules."
+    },
+    "supply": {
+      "subtitle": "Notre Approche",
+      "title": "UNE LOGIQUE SUPPLY INTÉGRÉE",
+      "description": "De l'identification du besoin à la livraison sur site, nous optimisons votre chaîne d'approvisionnement.",
+      "items": {
+        "sourcing": {
+          "title": "Sourcing",
+          "description": "Identification des meilleurs fournisseurs selon vos besoins qualité/prix."
+        },
+        "quality": {
+          "title": "Qualité",
+          "description": "Contrôle qualité systématique et traçabilité complète."
+        },
+        "logistics": {
+          "title": "Logistique",
+          "description": "Livraison optimisée vers vos sites, même les plus isolés."
+        },
+        "stock": {
+          "title": "Gestion Stock",
+          "description": "Optimisation des niveaux de stock et anticipation des besoins."
+        }
+      }
+    },
+    "quality": {
+      "subtitle": "Qualité",
+      "title": "TRAÇABILITÉ GARANTIE",
+      "items": [
+        "Pièces d'origine constructeur",
+        "Équivalents homologués certifiés",
+        "Traçabilité complète (lot, origine, date)",
+        "Garantie sur toutes les pièces fournies",
+        "Conseils techniques sur le choix des pièces",
+        "Gestion des retours et échanges"
+      ]
+    },
+    "categories": {
+      "subtitle": "Catalogue",
+      "title": "CATÉGORIES DE PIÈCES",
+      "items": [
+        "Filtration (air, huile, carburant)",
+        "Freinage et suspension",
+        "Transmission et embrayage",
+        "Électricité et éclairage",
+        "Hydraulique",
+        "Pneumatique",
+        "Pièces moteur",
+        "Carrosserie et vitrage"
+      ]
+    },
+    "platform": {
+      "subtitle": "Plateforme",
+      "title": "SPARE PARTS IFMS",
+      "description": "Commandez vos pièces détachées en ligne et suivez vos livraisons en temps réel.",
+      "cardTitle": "Plateforme Spare Parts IFMS",
+      "cardDescription": "Accédez au catalogue, passez vos commandes et gérez vos approvisionnements depuis une interface unique.",
+      "features": [
+        "Catalogue multi-marques",
+        "Recherche par référence ou équipement",
+        "Devis instantané",
+        "Suivi des commandes"
+      ],
+      "comingSoon": "Plateforme en construction"
+    },
+    "cta": {
+      "title": "BESOIN DE PIÈCES DÉTACHÉES ?",
+      "description": "Contactez notre équipe supply pour vos demandes de devis ou d'approvisionnement."
+    },
+    "requestQuote": "Demander un devis"
+  },
+  "rental": {
+    "hero": {
+      "subtitle": "Location",
+      "title": "RENTAL",
+      "description": "Location de véhicules et équipements adaptés à vos projets et contraintes terrain."
+    },
+    "vision": {
+      "subtitle": "Notre Vision",
+      "title": "UN SERVICE DE LOCATION ADAPTÉ",
+      "description": "IFMS prépare le lancement d'un service de location de véhicules et équipements spécialement conçu pour les environnements exigeants.",
+      "features": [
+        "Véhicules adaptés aux terrains difficiles",
+        "Équipements de chantier et manutention",
+        "Maintenance incluse",
+        "Flexibilité des contrats"
+      ]
+    },
+    "equipment": {
+      "subtitle": "Équipements",
+      "title": "TYPES D'ÉQUIPEMENTS PRÉVUS",
+      "items": {
+        "vehicles": {
+          "title": "Véhicules",
+          "items": [
+            "4x4 et pick-up renforcés",
+            "Camions et poids lourds",
+            "Véhicules utilitaires",
+            "Bus et minibus"
+          ]
+        },
+        "machinery": {
+          "title": "Engins",
+          "items": [
+            "Pelles et chargeuses",
+            "Bulldozers",
+            "Groupes électrogènes",
+            "Équipements de levage"
+          ]
+        }
+      }
+    },
+    "audience": {
+      "subtitle": "Pour Qui ?",
+      "title": "PUBLICS CIBLES",
+      "items": [
+        {
+          "title": "ONG & Humanitaire",
+          "description": "Flottes pour missions terrain et projets de développement."
+        },
+        {
+          "title": "Entreprises Minières",
+          "description": "Équipements pour sites d'exploration et d'exploitation."
+        },
+        {
+          "title": "Sociétés BTP",
+          "description": "Engins et véhicules pour chantiers de toutes tailles."
+        },
+        {
+          "title": "Industrie",
+          "description": "Solutions de mobilité pour sites industriels."
+        }
+      ]
+    },
+    "status": {
+      "subtitle": "Statut",
+      "title": "SERVICE EN PRÉPARATION",
+      "description": "Notre équipe travaille activement au lancement de ce nouveau service. Inscrivez-vous pour être informé dès l'ouverture.",
+      "cardTitle": "Plateforme Rental IFMS",
+      "cardDescription": "Bientôt disponible : réservez vos véhicules et équipements en ligne, gérez vos contrats et suivez vos locations.",
+      "features": [
+        "Catalogue équipements",
+        "Réservation en ligne",
+        "Gestion des contrats",
+        "Suivi en temps réel"
+      ],
+      "comingSoon": "Bientôt disponible"
+    },
+    "cta": {
+      "title": "INTÉRESSÉ PAR NOS SERVICES DE LOCATION ?",
+      "description": "Laissez-nous vos coordonnées pour être informé du lancement ou contactez-nous pour discuter de vos besoins."
+    },
+    "notify": "Être notifié du lancement"
+  },
+  "sectors": {
+    "hero": {
+      "subtitle": "Expertise Sectorielle",
+      "title": "NOS DOMAINES D'EXPLOITATION",
+      "description": "IFMS intervient dans les secteurs les plus exigeants où la fiabilité des équipements est une condition de succès."
+    },
+    "items": {
+      "industry": {
+        "title": "Industrie – Énergie & continuité opérationnelle",
+        "description": "Garant de la fiabilité et de la continuité énergétique pour les sites industriels : groupes électrogènes, systèmes de production d'énergie et équipements critiques.",
+        "challenges": [
+          "Maintenance préventive des groupes électrogènes",
+          "Supervision des systèmes de production d'énergie",
+          "Pilotage des équipements critiques",
+          "Préparation aux solutions hybrides"
+        ],
+        "stakes": [
+          "Continuité de la production d'énergie électrique",
+          "Fiabilité des groupes électrogènes et systèmes énergétiques",
+          "Réduction des coupures et arrêts critiques",
+          "Maîtrise des coûts énergétiques (diesel, maintenance)",
+          "Anticipation des évolutions vers des solutions plus durables"
+        ],
+        "value": [
+          "Maintenance prédictive et curative des groupes électrogènes",
+          "Supervision centralisée de vos équipements de production d'énergie",
+          "Techniciens terrain qualifiés pour interventions rapides",
+          "Approvisionnement en pièces et consommables certifiés",
+          "Accompagnement vers l'intégration de solutions hybrides (solaire/diesel)"
+        ]
+      },
+      "construction": {
+        "title": "Travaux Publics",
+        "description": "Support aux entreprises de BTP pour maximiser la disponibilité des engins de chantier et véhicules de transport.",
+        "challenges": [
+          "Maintenance des engins lourds",
+          "Interventions sur sites isolés",
+          "Soudure et réparations d'urgence",
+          "Gestion multi-chantiers"
+        ],
+        "stakes": [
+          "Respect des délais de chantier et pénalités associées",
+          "Gestion efficace d'une flotte dispersée sur plusieurs sites",
+          "Réactivité face aux pannes en environnement difficile"
+        ],
+        "value": [
+          "Interventions mécaniques mobiles directement sur vos chantiers",
+          "Suivi en temps réel de tous vos engins, quel que soit le site",
+          "Location de matériel de remplacement pour maintenir l'activité",
+          "Équipes formées aux contraintes spécifiques du BTP africain"
+        ]
+      },
+      "transport": {
+        "title": "Transport – Continuité d'exploitation & transition de flotte",
+        "description": "IFMS accompagne les flottes de transport dans leur continuité opérationnelle et leur transition progressive vers la mobilité électrique, de manière réaliste et adaptée aux contraintes africaines.",
+        "challenges": [
+          "Entretien des flottes poids lourds et utilitaires",
+          "Conformité réglementaire locale et internationale",
+          "Gestion de flottes mixtes (thermique / électrique)",
+          "Préparation à la transition vers la mobilité électrique"
+        ],
+        "stakes": [
+          "Continuité opérationnelle et disponibilité maximale des véhicules",
+          "Optimisation des coûts d'exploitation (carburant, maintenance)",
+          "Conformité aux évolutions réglementaires et environnementales",
+          "Anticipation des enjeux d'autonomie, recharge et maintenance EV",
+          "Préparation à l'introduction progressive de véhicules électriques"
+        ],
+        "value": [
+          "Maintenance préventive pour maximiser la disponibilité des flottes",
+          "Gestion carburant intégrée avec détection des anomalies",
+          "Suivi des documents et échéances réglementaires",
+          "Reporting détaillé pour optimiser votre TCO",
+          "Accompagnement à l'intégration progressive de véhicules électriques",
+          "Gestion technique des flottes mixtes thermique/électrique",
+          "Appui à la structuration des besoins recharge et infrastructure"
+        ]
+      },
+      "ngo": {
+        "title": "ONG",
+        "description": "Partenaire de confiance des organisations humanitaires pour leurs flottes en zones complexes et environnements difficiles.",
+        "challenges": [
+          "Interventions en zones reculées",
+          "Maintenance dans des conditions extrêmes",
+          "Recrutement de personnel qualifié",
+          "Optimisation budgétaire"
+        ],
+        "stakes": [
+          "Fiabilité des véhicules pour les missions critiques",
+          "Rigueur budgétaire et traçabilité des dépenses",
+          "Recrutement de personnel technique compétent localement"
+        ],
+        "value": [
+          "Expérience éprouvée en zones complexes (sahel, zones post-conflit)",
+          "Reporting transparent conforme aux exigences des bailleurs",
+          "Vivier de techniciens qualifiés via IFMS Talent",
+          "Audit de flotte pour optimiser l'allocation des ressources",
+          "Support 24/7 pour les missions d'urgence"
+        ]
+      }
+    },
+    "stakesTitle": "Vos Enjeux",
+    "valueTitle": "Ce que IFMS Apporte",
+    "challengesTitle": "Nos Réponses à Vos Défis",
+    "discussProject": "Discuter de votre projet",
+    "experience": {
+      "title": "UNE EXPÉRIENCE TERRAIN RECONNUE",
+      "description": "Nos équipes ont accumulé une expertise unique dans les environnements les plus exigeants.",
+      "continents": "Continents",
+      "countries": "Pays d'intervention",
+      "projects": "Projets réalisés",
+      "clients": "Clients fidèles"
+    },
+    "cta": {
+      "title": "QUEL EST VOTRE SECTEUR ?",
+      "description": "Discutons de vos besoins spécifiques et de la façon dont IFMS peut vous accompagner."
+    }
+  },
+  "contact": {
+    "hero": {
+      "subtitle": "Contact",
+      "title": "NOUS JOINDRE",
+      "description": "Une question, un projet, une demande de devis ? Notre équipe est à votre disposition."
+    },
+    "form": {
+      "subtitle": "Formulaire",
+      "title": "ENVOYEZ-NOUS UN MESSAGE",
+      "fields": {
+        "category": "Vous êtes...",
+        "categories": {
+          "client": "Un client potentiel",
+          "partner": "Un partenaire",
+          "talent": "Un candidat / talent"
+        },
+        "interest": "Sujet d'intérêt",
+        "interests": {
+          "audit": "Audit de flotte",
+          "fleetManagement": "Fleet Management",
+          "recruitment": "Recrutement",
+          "training": "Formation",
+          "mechanical": "Services mécaniques",
+          "spareParts": "Pièces détachées",
+          "rental": "Location",
+          "other": "Autre"
+        },
+        "lastName": "Nom",
+        "firstName": "Prénom",
+        "email": "Email",
+        "phone": "Téléphone",
+        "company": "Entreprise / Organisation",
+        "message": "Votre message",
+        "submit": "Envoyer le message",
+        "required": "Les champs marqués * sont obligatoires"
+      }
+    },
+    "info": {
+      "subtitle": "Coordonnées",
+      "title": "NOS COORDONNÉES",
+      "email": "Email",
+      "phone": "Téléphone",
+      "address": "Adresse",
+      "social": "Réseaux"
+    },
+    "availability": {
+      "title": "Disponibilité",
+      "description": "Notre équipe répond généralement sous 24 à 48 heures ouvrées."
+    }
+  },
+  "common": {
+    "learnMore": "En savoir plus",
+    "contactUs": "Nous contacter",
+    "status": {
+      "active": "Disponible",
+      "comingSoon": "Bientôt disponible",
+      "inDevelopment": "En développement"
+    },
+    "privacyConsent": {
+      "label": "J'ai lu et j'accepte la",
+      "link": "politique de confidentialité",
+      "required": "Vous devez accepter la politique de confidentialité pour envoyer le formulaire."
+    },
+    "energyModule": {
+      "label": "Ajouter le module Énergie",
+      "hint": "Module Énergie (option complémentaire sur chiffrage dédié)"
+    },
+    "contaminationModules": {
+      "title": "Offres autonomes — Audit Contamination & Analyses d'huile",
+      "standaloneNote": "Vous pouvez aussi demander une intervention Contamination ou Analyses d'huile sans pack d'audit complet. Cochez simplement l'offre qui vous intéresse ci-dessous.",
+      "audit": {
+        "label": "Je souhaite un Audit Contamination",
+        "hint": "Offre autonome — diagnostic ciblé de la propreté des fluides et de leur impact sur la fiabilité"
+      },
+      "oil": {
+        "label": "Je souhaite des Analyses d'huile",
+        "hint": "Offre autonome — prestation d'analyse en laboratoire (bulletin d'échantillon ou rapport de campagne)"
+      }
+    },
+    "country": {
+      "placeholder": "Sélectionnez un pays",
+      "search": "Rechercher un pays…",
+      "empty": "Aucun pays trouvé",
+      "groupAfrica": "Afrique",
+      "groupOthers": "Autres pays"
+    },
+    "city": {
+      "label": "Ville",
+      "placeholder": "Saisissez votre ville"
+    },
+    "phone": {
+      "placeholder": "Numéro",
+      "changeCountry": "Changer le pays"
+    }
+  },
+  "servicesPage": {
+    "hero": {
+      "subtitle": "Nos Services",
+      "title": "DES SOLUTIONS COMPLÈTES POUR VOTRE FLOTTE",
+      "description": "IFMS propose une gamme complète de services pour accompagner les organisations dans la gestion, la maintenance et l'optimisation de leurs flottes et équipements."
+    },
+    "grid": {
+      "subtitle": "Nos Expertises",
+      "title": "DÉCOUVREZ NOS 6 MÉTIERS",
+      "description": "Chaque service est conçu pour répondre aux défis spécifiques des environnements exigeants."
+    },
+    "advantages": {
+      "subtitle": "Pourquoi IFMS ?",
+      "title": "UNE EXPERTISE QUI FAIT LA DIFFÉRENCE",
+      "description": "Nous combinons expertise terrain, méthodologie structurée et accompagnement personnalisé.",
+      "items": [
+        "Méthodologie propriétaire éprouvée sur le terrain",
+        "Équipes d'experts avec une expérience panafricaine",
+        "Approche orientée résultats et performance mesurable",
+        "Accompagnement sur-mesure adapté à votre contexte"
+      ]
+    },
+    "cta": {
+      "title": "Besoin d'un diagnostic ?",
+      "description": "Nos experts réalisent un audit complet de votre flotte et vous proposent des recommandations priorisées."
+    },
+    "finalCta": {
+      "title": "PRÊT À OPTIMISER VOTRE FLOTTE ?",
+      "description": "Demandez une démonstration personnalisée de nos solutions ou contactez nos experts."
+    }
+  },
+  "homeNew": {
+    "hero": {
+      "subtitle": "Cabinet africain spécialisé — Flotte · Garage · Maintenance · Actifs motorisés",
+      "title": "VOS FLOTTES ET GARAGES SOUS-PERFORMENT ? NOUS SAVONS POURQUOI.",
+      "description": "IFMS audite, structure et transforme la gestion de vos flottes, garages et actifs motorisés pour réduire vos coûts, fiabiliser vos opérations et professionnaliser vos équipes."
+    },
+    "requestDiagnostic": "Demander un Diagnostic Flash",
+    "discoverOffers": "Découvrir nos offres",
+    "painPoints": {
+      "subtitle": "Vos enjeux",
+      "title": "LES PROBLÈMES QUE NOUS RÉSOLVONS",
+      "items": [
+        {
+          "title": "Coûts hors de contrôle",
+          "description": "Maintenance réactive, surconsommation carburant, pannes répétées : votre flotte coûte plus qu'elle ne devrait."
+        },
+        {
+          "title": "Aucune visibilité opérationnelle",
+          "description": "Pas de données fiables, pas de KPI, pas de tableaux de bord : vous gérez à l'aveugle."
+        },
+        {
+          "title": "Équipes non structurées",
+          "description": "Processus informels, compétences non évaluées, turn-over élevé : vos équipes ne sont pas armées."
+        },
+        {
+          "title": "Pas de stratégie maintenance",
+          "description": "Aucun plan préventif, pas de traçabilité, conformité non assurée : vous subissez au lieu de piloter."
+        }
+      ]
+    },
+    "offers": {
+      "subtitle": "Nos offres",
+      "title": "6 OFFRES POUR TRANSFORMER VOTRE PERFORMANCE",
+      "items": [
+        {
+          "title": "Diagnostic Flash IFMS",
+          "description": "Lecture initiale sur le socle obligatoire (Flotte, Garage, Organisation, HSE). Premier positionnement de maturité, priorités et quick wins en 5 jours.",
+          "href": "/diagnostic-flash"
+        },
+        {
+          "title": "Audit Complet IFMS",
+          "description": "Analyse approfondie du socle obligatoire avec scoring par domaine, diagnostic des causes racines et feuille de route stratégique. Module Énergie en option.",
+          "href": "/audit-complet"
+        },
+        {
+          "title": "Audit Contamination & Analyses d'huile",
+          "description": "Audit ciblé de la contamination des fluides et campagnes d'analyses d'huile, avec livrables exploitables (rapports, plans correctifs, indicateurs de fiabilité).",
+          "href": "/audit-contamination"
+        },
+        {
+          "title": "Accompagnement de transformation IFMS",
+          "description": "Pilotage de la mise en œuvre : structuration des processus, déploiement terrain, montée en compétence et suivi dans la durée.",
+          "href": "/accompagnement"
+        },
+        {
+          "title": "Formation métier certifiante",
+          "description": "Programmes de formation technique et managériale adaptés à vos métiers flotte, garage et maintenance.",
+          "href": "/formation"
+        },
+        {
+          "title": "Recrutement technique sécurisé",
+          "description": "Identification, évaluation et mobilisation de profils techniques qualifiés pour vos opérations.",
+          "href": "/recrutement"
+        }
+      ]
+    },
+    "process": {
+      "subtitle": "Notre démarche",
+      "title": "UNE LOGIQUE D'INTERVENTION PROGRESSIVE",
+      "steps": [
+        {
+          "step": "1",
+          "title": "Audit & Analyses",
+          "description": "Diagnostic de votre situation et analyses techniques (contamination, huiles)"
+        },
+        {
+          "step": "2",
+          "title": "Recommandations",
+          "description": "Plan d'action priorisé et chiffré"
+        },
+        {
+          "step": "3",
+          "title": "Mise en œuvre",
+          "description": "Accompagnement terrain et structuration"
+        },
+        {
+          "step": "4",
+          "title": "Formation & Recrutement",
+          "description": "Montée en compétences et renfort"
+        },
+        {
+          "step": "5",
+          "title": "Digitalisation",
+          "description": "Outils de pilotage et abonnement"
+        }
+      ]
+    },
+    "sectors": {
+      "subtitle": "Secteurs",
+      "title": "DES SECTEURS EXIGEANTS, UNE EXPERTISE TERRAIN",
+      "items": [
+        {
+          "name": "Mines & Énergie",
+          "description": "Engins, véhicules lourds, groupes électrogènes"
+        },
+        {
+          "name": "BTP & Construction",
+          "description": "Flottes de chantier, engins, logistique"
+        },
+        {
+          "name": "Transport & Logistique",
+          "description": "Flottes de transport, livraison, distribution"
+        },
+        {
+          "name": "Industrie & Manufacturing",
+          "description": "Actifs industriels, maintenance usine"
+        }
+      ],
+      "cta": "Voir tous les secteurs"
+    },
+    "tools": {
+      "subtitle": "Nos outils propriétaires",
+      "title": "DES OUTILS AU SERVICE DE NOS MISSIONS",
+      "description": "Chaque intervention IFMS s'appuie sur des outils digitaux propriétaires conçus pour structurer, mesurer et piloter la performance.",
+      "items": [
+        {
+          "name": "IFMS Audit Hub",
+          "role": "Audit structuré, scoring, rapports — modules Contamination & Analyses d'huile inclus"
+        },
+        {
+          "name": "Fleet Maintainer Pro",
+          "role": "Pilotage maintenance et flotte"
+        },
+        {
+          "name": "IFMS Talent",
+          "role": "Recrutement et évaluation technique"
+        },
+        {
+          "name": "IFMS Skills Academy",
+          "role": "Formation et certification — parcours certifiant Contamination & Analyses d'huile"
+        }
+      ],
+      "cta": "Découvrir nos outils"
+    },
+    "credibility": {
+      "subtitle": "Pourquoi IFMS",
+      "title": "UN CABINET ANCRÉ EN AFRIQUE, TOURNÉ VERS LA PERFORMANCE",
+      "points": [
+        "Méthodologie propriétaire éprouvée sur le terrain africain",
+        "Interventions dans les secteurs les plus exigeants",
+        "Équipes d'experts techniques et managériaux",
+        "Outils digitaux propriétaires intégrés",
+        "Approche orientée résultats mesurables"
+      ],
+      "stats": [
+        {
+          "value": "5",
+          "label": "Domaines d'expertise"
+        },
+        {
+          "value": "Multi-pays",
+          "label": "Présence africaine"
+        },
+        {
+          "value": "5",
+          "label": "Secteurs couverts"
+        },
+        {
+          "value": "4",
+          "label": "Outils propriétaires"
+        }
+      ]
+    },
+    "finalCta": {
+      "title": "PRÊT À REPRENDRE LE CONTRÔLE DE VOTRE FLOTTE ?",
+      "description": "Demandez un Diagnostic Flash gratuit. Obtenez rapidement une vision claire de votre situation et des premières recommandations actionnables.",
+      "contactCta": "Nous contacter",
+      "contaminationLink": "Vous cherchez plutôt un audit contamination ou des analyses d'huile ?"
+    }
+  },
+  "certificationPage": {
+    "hero": {
+      "subtitle": "Certification Officielle",
+      "title": "CERTIFICATION CERTIFIED IFMS AUDITOR",
+      "description": "La reconnaissance officielle de l'excellence méthodologique en gouvernance d'actifs mobiles."
+    },
+    "why": {
+      "subtitle": "Pourquoi",
+      "title": "GARANTIR L'INTÉGRITÉ MÉTHODOLOGIQUE DU SYSTÈME IFMS",
+      "description": "La certification Certified IFMS Auditor a été créée pour assurer la conformité des interventions au référentiel IFMS et garantir un niveau d'excellence homogène sur le marché.",
+      "subtitle2": "Seuls les professionnels certifiés sont habilités à réaliser des audits, diagnostics et accompagnements selon la méthodologie IFMS."
+    },
+    "process": {
+      "subtitle": "Processus",
+      "title": "UN PARCOURS EXIGEANT ET SÉLECTIF",
+      "steps": [
+        {
+          "title": "Prérequis",
+          "description": "Expérience professionnelle minimum 5 ans en gestion d'actifs, formation initiale technique ou gestion, références clients vérifiables."
+        },
+        {
+          "title": "Formation théorique",
+          "description": "40 heures de formation au référentiel IFMS. Modules : structuration, pilotage, gouvernance, audit. Examen théorique (QCM + études de cas)."
+        },
+        {
+          "title": "Formation pratique",
+          "description": "3 missions accompagnées, supervision par auditeur senior, restitution et évaluation."
+        },
+        {
+          "title": "Évaluation finale",
+          "description": "Présentation devant le Comité IFMS, étude de cas complète, entretien de validation."
+        },
+        {
+          "title": "Certification",
+          "description": "Délivrance du titre Certified IFMS Auditor. Validité : 3 ans. Renouvellement conditionné."
+        }
+      ]
+    },
+    "committee": {
+      "subtitle": "Comité IFMS",
+      "title": "UN COMITÉ INDÉPENDANT GARANT DE L'EXIGENCE",
+      "description": "Le Comité IFMS est composé d'experts reconnus en gouvernance d'actifs, maintenance industrielle et audit organisationnel. Il définit les critères de certification, évalue les candidats et veille à la conformité des pratiques."
+    },
+    "maintenance": {
+      "subtitle": "Exigence Permanente",
+      "title": "CRITÈRES DE MAINTIEN",
+      "items": [
+        "Formation continue (16h/an minimum)",
+        "Respect code déontologie",
+        "Minimum 2 missions/an",
+        "Évaluation par les pairs",
+        "Renouvellement tous les 3 ans"
+      ]
+    },
+    "auditors": {
+      "subtitle": "Auditeurs Certifiés",
+      "title": "LISTE OFFICIELLE DES AUDITEURS CERTIFIÉS IFMS",
+      "note": "Seuls les auditeurs listés ici sont habilités à intervenir au nom du système IFMS.",
+      "columns": {
+        "name": "Nom",
+        "certification": "Certification",
+        "specialization": "Spécialité",
+        "region": "Région",
+        "validity": "Validité"
+      }
+    },
+    "ctaPro": "Candidater à la certification",
+    "ctaOrg": "Faire appel à un auditeur certifié"
+  },
+  "ourSystem": {
+    "hero": {
+      "subtitle": "Cadre Méthodologique",
+      "title": "LE SYSTÈME IFMS : CADRE MÉTHODOLOGIQUE DE GOUVERNANCE FLOTTE",
+      "description": "Une approche structurée pour piloter la performance, maîtriser les coûts et garantir la conformité opérationnelle."
+    },
+    "framework": {
+      "subtitle": "Référentiel",
+      "title": "UN RÉFÉRENTIEL MÉTHODOLOGIQUE COMPLET",
+      "pillars": [
+        {
+          "title": "Structuration",
+          "items": [
+            "Taxonomie normalisée",
+            "Référentiels métier",
+            "Processus standardisés",
+            "Documentation centralisée"
+          ]
+        },
+        {
+          "title": "Pilotage",
+          "items": [
+            "Indicateurs clés (KPI)",
+            "Tableaux de bord stratégiques",
+            "Alertes temps réel",
+            "Reporting automatisé"
+          ]
+        },
+        {
+          "title": "Gouvernance",
+          "items": [
+            "Niveaux de décision définis",
+            "Contrôle interne",
+            "Audit et conformité",
+            "Traçabilité totale"
+          ]
+        },
+        {
+          "title": "Amélioration continue",
+          "items": [
+            "Mesure de performance",
+            "Plans d'action ciblés",
+            "Retour d'expérience",
+            "Optimisation permanente"
+          ]
+        }
+      ]
+    },
+    "scope": {
+      "subtitle": "Périmètre",
+      "title": "APPLICABLE À TOUS TYPES D'ACTIFS MOBILES ET INDUSTRIELS",
+      "items": [
+        "Flottes de transport",
+        "Engins de chantier",
+        "Matériel agricole",
+        "Actifs industriels mobiles",
+        "Flottes utilitaires",
+        "Transport de personnes"
+      ]
+    },
+    "benefits": {
+      "subtitle": "Résultats",
+      "title": "DES RÉSULTATS QUANTIFIABLES",
+      "items": [
+        {
+          "title": "Réduction TCO",
+          "points": [
+            "Optimisation maintenance",
+            "Maîtrise consommations",
+            "Allongement durée de vie"
+          ]
+        },
+        {
+          "title": "Amélioration disponibilité",
+          "points": [
+            "Planification optimisée",
+            "Réduction temps d'arrêt",
+            "Prévisibilité accrue"
+          ]
+        },
+        {
+          "title": "Conformité garantie",
+          "points": [
+            "Traçabilité réglementaire",
+            "Audit facilité",
+            "Réduction risques"
+          ]
+        }
+      ]
+    },
+    "cta": "Découvrir les niveaux d'intervention"
+  },
+  "interventionLevels": {
+    "hero": {
+      "subtitle": "Niveaux d'Intervention",
+      "title": "4 NIVEAUX D'INTERVENTION SELON VOTRE MATURITÉ",
+      "description": "Une progression structurée pour passer d'une gestion réactive à une maîtrise stratégique de vos actifs."
+    },
+    "levels": [
+      {
+        "name": "Stabilisation",
+        "objective": "Fiabiliser les fondamentaux opérationnels",
+        "scope": [
+          "Collecte et centralisation des données",
+          "Fiabilisation inventaire actifs",
+          "Mise en conformité réglementaire",
+          "Traçabilité interventions",
+          "Historique complet"
+        ],
+        "profile": "Organisation avec gestion éclatée, données non fiables, traçabilité partielle, outils non connectés.",
+        "results": [
+          "Base de données fiable à 95%+",
+          "Conformité réglementaire assurée",
+          "Traçabilité totale des interventions",
+          "Visibilité complète sur l'inventaire"
+        ],
+        "duration": "3 à 6 mois",
+        "deliverables": [
+          "Base de données normalisée",
+          "Cartographie complète des actifs",
+          "Procédures de traçabilité",
+          "Tableau de bord de suivi"
+        ]
+      },
+      {
+        "name": "Structuration",
+        "objective": "Normaliser et organiser les processus",
+        "scope": [
+          "Taxonomie métier unifiée",
+          "Workflows standardisés",
+          "Processus documentés",
+          "Rôles et responsabilités définis",
+          "Référentiels opérationnels"
+        ],
+        "profile": "Organisation disposant de données fiables mais processus hétérogènes, organisation informelle, standardisation faible.",
+        "results": [
+          "Processus normalisés et documentés",
+          "Organisation claire des responsabilités",
+          "Taxonomie unifiée appliquée",
+          "Workflows automatisés"
+        ],
+        "duration": "6 à 12 mois",
+        "deliverables": [
+          "Manuel de procédures",
+          "Référentiel taxonomique",
+          "Workflows configurés",
+          "Matrice de responsabilités"
+        ]
+      },
+      {
+        "name": "Maîtrise",
+        "objective": "Piloter la performance par les indicateurs",
+        "scope": [
+          "Indicateurs de performance (KPI)",
+          "Tableaux de bord stratégiques",
+          "Contrôle de gestion",
+          "Pilotage préventif",
+          "Analyse de performance"
+        ],
+        "profile": "Organisation structurée cherchant à piloter finement la performance, optimiser les coûts, anticiper les dérives.",
+        "results": [
+          "Pilotage temps réel par KPI",
+          "Tableaux de bord décisionnels",
+          "Détection précoce des anomalies",
+          "Performance mesurée et suivie"
+        ],
+        "duration": "12 à 18 mois",
+        "deliverables": [
+          "Bibliothèque KPI",
+          "Tableaux de bord personnalisés",
+          "Rapports d'analyse",
+          "Plans d'action ciblés"
+        ]
+      },
+      {
+        "name": "Optimisation",
+        "objective": "Excellence opérationnelle et amélioration continue",
+        "scope": [
+          "Maintenance prédictive",
+          "Optimisation TCO",
+          "Innovation technologique",
+          "Amélioration continue",
+          "Benchmarking"
+        ],
+        "profile": "Organisation mature cherchant l'excellence, l'innovation, la réduction continue des coûts et l'optimisation maximale.",
+        "results": [
+          "Maintenance prédictive opérationnelle",
+          "TCO optimisé en continu",
+          "Disponibilité maximisée",
+          "Culture amélioration continue"
+        ],
+        "duration": "Programme continu",
+        "deliverables": [
+          "Modèles prédictifs",
+          "Plans d'optimisation annuels",
+          "Rapports d'innovation",
+          "Benchmarks sectoriels"
+        ]
+      }
+    ],
+    "cta": "Identifier votre niveau actuel"
+  },
+  "solutionsPage": {
+    "hero": {
+      "subtitle": "Solutions Complémentaires",
+      "title": "SOLUTIONS COMPLÉMENTAIRES INTÉGRABLES",
+      "description": "Des services opérationnels conçus pour s'intégrer dans un cadre de gouvernance structuré."
+    },
+    "intro": "IFMS propose des solutions opérationnelles complémentaires permettant d'adresser des enjeux spécifiques : gestion des pièces, location d'actifs, externalisation de maintenance. Ces solutions s'intègrent dans le cadre méthodologique IFMS et bénéficient du pilotage Fleet Maintainer Pro.",
+    "final": {
+      "title": "DES SOLUTIONS INTÉGRÉES, PAS ISOLÉES",
+      "description": "Toutes ces solutions sont conçues pour s'intégrer harmonieusement dans le système IFMS et bénéficier du pilotage Fleet Maintainer Pro."
+    }
+  },
+  "aboutPage": {
+    "hero": {
+      "subtitle": "À propos",
+      "title": "Le partenaire africain de votre performance opérationnelle",
+      "description": "Cabinet spécialisé en maintenance, flotte et fiabilité des actifs motorisés. IFMS accompagne les organisations africaines vers l'excellence opérationnelle.",
+      "cta": "Demander un diagnostic",
+      "ctaSecondary": "Nous contacter"
+    },
+    "whoWeAre": {
+      "subtitle": "Qui sommes-nous",
+      "title": "Un cabinet africain, spécialisé et engagé",
+      "paragraph1": "IFMS est un cabinet de conseil panafricain dédié à la performance opérationnelle des organisations qui exploitent des flottes, des ateliers, des équipements motorisés ou des infrastructures de maintenance.",
+      "paragraph2": "Notre conviction : la maintenance n'est pas un centre de coût, c'est un levier de performance stratégique. IFMS aide les organisations à transformer leur maintenance en avantage opérationnel."
+    },
+    "whyExists": {
+      "subtitle": "Notre raison d'être",
+      "title": "Pourquoi IFMS existe",
+      "description": "Parce que trop d'organisations africaines subissent leur maintenance au lieu de la piloter.",
+      "items": [
+        "Flottes mal entretenues, pannes récurrentes, coûts hors de contrôle",
+        "Ateliers non structurés, pas de procédures, pas de traçabilité",
+        "Équipes techniques non formées et non évaluées",
+        "Pas de KPI, pas de pilotage, pas de visibilité pour la direction",
+        "Des rapports d'audit sans suite, des recommandations sans exécution"
+      ],
+      "conclusion": "IFMS est né pour répondre à ces réalités, avec une approche structurée, adaptée au terrain africain et orientée résultats."
+    },
+    "mva": {
+      "items": [
+        {
+          "label": "Mission",
+          "text": "Aider les organisations à structurer, professionnaliser et piloter leur maintenance, leur flotte et leurs actifs motorisés pour atteindre une performance opérationnelle durable."
+        },
+        {
+          "label": "Vision",
+          "text": "Devenir le référentiel africain en matière de gestion de maintenance et de flotte, en combinant expertise terrain, méthodologie rigoureuse et outils propriétaires."
+        },
+        {
+          "label": "Ambition",
+          "text": "Accompagner la transformation opérationnelle de centaines d'organisations africaines et contribuer à élever les standards de maintenance sur le continent."
+        }
+      ]
+    },
+    "singularity": {
+      "subtitle": "Notre singularité",
+      "title": "Ce qui fait la différence IFMS",
+      "items": [
+        {
+          "title": "Ancrage africain",
+          "description": "IFMS est né en Afrique, pour l'Afrique. Nos consultants connaissent les réalités terrain, les contraintes logistiques et les contextes opérationnels du continent."
+        },
+        {
+          "title": "Spécialisation métier",
+          "description": "Nous ne faisons que ça : maintenance, flotte, atelier, actifs motorisés. Cette spécialisation est notre force."
+        },
+        {
+          "title": "Approche intégrée",
+          "description": "Diagnostic, accompagnement, formation, recrutement : une chaîne de valeur complète, pas des prestations isolées."
+        },
+        {
+          "title": "Outils propriétaires",
+          "description": "Nos plateformes (Audit Hub, Fleet Maintainer Pro, IFMS Talent, Skills Academy) renforcent chaque mission avec rigueur et traçabilité."
+        },
+        {
+          "title": "Orientation résultat",
+          "description": "Nous ne vendons pas des rapports, nous accompagnons des transformations. Chaque mission vise un résultat mesurable."
+        }
+      ]
+    },
+    "sectors": {
+      "subtitle": "Nos univers",
+      "title": "Où IFMS intervient",
+      "description": "IFMS accompagne des organisations dans des secteurs où la maintenance et la fiabilité des actifs sont critiques.",
+      "tags": [
+        "ONG & Humanitaire",
+        "Transport & Logistique",
+        "BTP & Construction",
+        "Industrie & Mines",
+        "Institutions & Projets"
+      ],
+      "cta": "Voir nos secteurs en détail"
+    },
+    "triptych": {
+      "subtitle": "Notre approche",
+      "title": "Terrain + Méthode + Outils",
+      "description": "Ce triptyque est au cœur de chaque intervention IFMS.",
+      "items": [
+        {
+          "title": "Terrain",
+          "description": "Observation directe, entretiens, collecte de données sur site. Pas de diagnostic à distance.",
+          "items": [
+            "Visites d'ateliers et de garages",
+            "Entretiens avec les équipes",
+            "Analyse des pratiques réelles"
+          ]
+        },
+        {
+          "title": "Méthode",
+          "description": "Grilles structurées, scoring, priorisation, plans d'action. Une démarche reproductible et rigoureuse.",
+          "items": [
+            "4 niveaux de maturité",
+            "Scoring multi-critères",
+            "Feuilles de route priorisées"
+          ]
+        },
+        {
+          "title": "Outils",
+          "description": "Plateformes propriétaires qui structurent, mesurent et pérennisent chaque intervention.",
+          "items": [
+            "IFMS Audit Hub",
+            "Fleet Maintainer Pro",
+            "IFMS Talent & Skills Academy"
+          ]
+        }
+      ],
+      "ctaMethodology": "Notre méthodologie",
+      "ctaTools": "Nos outils"
+    },
+    "stats": {
+      "items": [
+        {
+          "value": "5",
+          "label": "Offres intégrées"
+        },
+        {
+          "value": "5",
+          "label": "Secteurs d'intervention"
+        },
+        {
+          "value": "4",
+          "label": "Outils propriétaires"
+        },
+        {
+          "value": "100%",
+          "label": "Focalisés sur l'Afrique"
+        }
+      ]
+    },
+    "cta": {
+      "title": "Prêt à transformer votre maintenance ?",
+      "description": "Discutons de vos enjeux. IFMS vous accompagne de l'état des lieux à la performance opérationnelle."
+    }
+  },
+  "formationPage": {
+    "hero": {
+      "subtitle": "Formation métier",
+      "title": "Des équipes compétentes, une maintenance performante",
+      "description": "Formations terrain adaptées aux métiers de la flotte, du garage et de la maintenance. Présentiel, en ligne ou blended : nous renforçons les compétences de vos équipes pour des résultats opérationnels durables.",
+      "cta": "Demander un programme de formation",
+      "ctaSecondary": "Commencer par un diagnostic"
+    },
+    "problems": {
+      "subtitle": "Le constat",
+      "title": "Pourquoi la formation technique est un levier stratégique",
+      "description": "Sans compétences à jour, même les meilleurs outils et processus restent sous-exploités.",
+      "items": [
+        {
+          "title": "Des pannes répétées liées à de mauvaises pratiques",
+          "description": "Les équipes techniques reproduisent des gestes non conformes faute de formation structurée."
+        },
+        {
+          "title": "Des responsables techniques sans outils de pilotage",
+          "description": "Les managers de flotte ou de garage n'ont pas été formés à piloter la performance maintenance."
+        },
+        {
+          "title": "Pas de culture maintenance préventive",
+          "description": "Les interventions restent curatives car les équipes ne maîtrisent pas les méthodes préventives."
+        },
+        {
+          "title": "Aucune exploitation des données disponibles",
+          "description": "Les outils existent mais personne n'est formé à les utiliser pour prendre des décisions."
+        }
+      ]
+    },
+    "domains": {
+      "subtitle": "Nos domaines",
+      "title": "8 domaines de formation couverts",
+      "description": "Des programmes concrets couvrant l'ensemble des compétences nécessaires à la performance de votre maintenance et de votre exploitation.",
+      "items": [
+        {
+          "title": "Mécanique automobile",
+          "description": "Diagnostic moteur, systèmes de freinage, transmission, électricité auto, entretien préventif."
+        },
+        {
+          "title": "Maintenance d'équipements et engins",
+          "description": "Maintenance préventive et curative des engins de chantier, groupes électrogènes, équipements industriels."
+        },
+        {
+          "title": "Gestion de flotte et de garage",
+          "description": "Organisation d'atelier, planification des interventions, gestion des stocks de pièces, suivi des coûts."
+        },
+        {
+          "title": "HSE — Hygiène, Sécurité, Environnement",
+          "description": "Sécurité en atelier, gestion des risques, conformité réglementaire, bonnes pratiques environnementales."
+        },
+        {
+          "title": "Pilotage opérationnel",
+          "description": "Tableaux de bord, KPIs maintenance, analyse des coûts, reporting et aide à la décision."
+        },
+        {
+          "title": "Organisation et encadrement",
+          "description": "Management d'équipe technique, structuration des rôles, procédures, documentation opérationnelle."
+        },
+        {
+          "title": "Conduite professionnelle & écoconduite",
+          "description": "Formation des chauffeurs PL/VL : écoconduite, conduite défensive, sécurité routière, réduction consommation et usure."
+        },
+        {
+          "title": "Opération sécurisée des engins",
+          "description": "Formation des conducteurs d'engins : sécurité d'exploitation, manœuvres, prévention des risques chantier, discipline opérationnelle."
+        }
+      ]
+    },
+    "formats": {
+      "subtitle": "Nos formats",
+      "title": "Des formats adaptés à vos contraintes",
+      "description": "Présentiel, en ligne ou hybride : chaque format est conçu pour maximiser l'impact terrain.",
+      "items": [
+        {
+          "title": "Présentiel terrain",
+          "description": "Formations en atelier, sur site client, avec mise en pratique directe sur les équipements réels.",
+          "badge": "Sur site"
+        },
+        {
+          "title": "En ligne",
+          "description": "Modules e-learning accessibles à distance, adaptés aux contraintes des équipes dispersées géographiquement.",
+          "badge": "À distance"
+        },
+        {
+          "title": "Blended learning",
+          "description": "Combinaison de modules en ligne et de sessions pratiques en présentiel pour un apprentissage complet.",
+          "badge": "Hybride"
+        }
+      ]
+    },
+    "audiences": {
+      "subtitle": "Pour qui",
+      "title": "À qui s'adressent nos formations",
+      "items": [
+        {
+          "title": "Techniciens et mécaniciens",
+          "description": "Montée en compétence technique, bonnes pratiques, sécurité."
+        },
+        {
+          "title": "Chefs d'atelier et superviseurs",
+          "description": "Organisation, encadrement, gestion des priorités, reporting."
+        },
+        {
+          "title": "Responsables de flotte",
+          "description": "Pilotage, optimisation des coûts, gestion des prestataires."
+        },
+        {
+          "title": "Directions techniques et opérationnelles",
+          "description": "Vision stratégique, KPIs, prise de décision basée sur les données."
+        },
+        {
+          "title": "Chauffeurs PL/VL",
+          "description": "Écoconduite, conduite défensive, sécurité routière, réduction carburant et usure."
+        },
+        {
+          "title": "Conducteurs d'engins",
+          "description": "Opération sécurisée, manœuvres, prévention des risques chantier, discipline opérationnelle."
+        }
+      ]
+    },
+    "results": {
+      "subtitle": "Résultats",
+      "title": "Ce que votre organisation y gagne",
+      "description": "Des résultats concrets, mesurables et durables pour votre exploitation.",
+      "items": [
+        "Des équipes plus compétentes et plus autonomes sur le terrain",
+        "Une réduction des erreurs techniques et des pannes évitables",
+        "Une culture maintenance préventive installée durablement",
+        "Des managers capables de piloter la performance avec des indicateurs",
+        "Une meilleure utilisation des outils digitaux déployés",
+        "Un retour sur investissement mesurable en productivité et disponibilité"
+      ]
+    },
+    "whyIfms": {
+      "subtitle": "Notre différence",
+      "title": "Pourquoi choisir les formations IFMS",
+      "items": [
+        {
+          "title": "Formations issues du terrain",
+          "description": "Nos programmes sont conçus à partir de missions réelles d'audit et d'accompagnement, pas de manuels théoriques."
+        },
+        {
+          "title": "Formateurs praticiens",
+          "description": "Nos formateurs sont des consultants et techniciens qui interviennent quotidiennement sur le terrain africain."
+        },
+        {
+          "title": "Impact opérationnel mesurable",
+          "description": "Chaque formation vise un résultat concret : réduction des pannes, amélioration des processus, montée en autonomie."
+        },
+        {
+          "title": "Intégrée à la chaîne IFMS",
+          "description": "La formation s'inscrit dans la logique audit → accompagnement → formation → performance. Pas un module isolé."
+        }
+      ]
+    },
+    "academy": {
+      "title": "IFMS Skills Academy",
+      "description": "IFMS Skills Academy est notre plateforme e-learning dédiée aux métiers de la flotte et de la maintenance. Elle prolonge nos formations terrain en offrant à vos équipes un accès continu à des parcours certifiants, des modules vidéo et des évaluations de compétences — accessibles partout, à tout moment.",
+      "features": [
+        {
+          "title": "Parcours en ligne",
+          "description": "Modules vidéo structurés par métier et niveau de compétence."
+        },
+        {
+          "title": "Certifications",
+          "description": "Évaluations et attestations pour valider les acquis."
+        },
+        {
+          "title": "Contenus terrain",
+          "description": "Formations conçues à partir de missions réelles IFMS."
+        }
+      ],
+      "cta": "Accéder à IFMS Skills Academy",
+      "ctaSecondary": "Demander un accès entreprise"
+    },
+    "cta": {
+      "title": "Investissez dans les compétences de vos équipes",
+      "description": "Contactez-nous pour définir un programme de formation adapté à vos métiers, vos équipes et vos objectifs opérationnels.",
+      "ctaSecondary": "Découvrir IFMS Skills Academy"
+    }
+  },
+  "accompagnementPage": {
+    "hero": {
+      "subtitle": "IFMS PREMIUM — Accompagnement de transformation",
+      "title": "Passez du diagnostic à la performance opérationnelle",
+      "description": "IFMS PREMIUM, c'est bien plus qu'un audit : un dispositif de pilotage et de transformation durable. Nous vous accompagnons dans la mise en œuvre concrète, la structuration de vos processus, le déploiement terrain et le suivi dans la durée — jusqu'à l'autonomie de votre organisation.",
+      "cta": "Demander un accompagnement",
+      "ctaSecondary": "Commencer par un diagnostic"
+    },
+    "blocages": {
+      "subtitle": "Le constat",
+      "title": "Pourquoi les organisations bloquent après un audit",
+      "description": "Un diagnostic révèle les problèmes. Mais sans accompagnement structuré, les recommandations ne se transforment jamais en résultats.",
+      "items": [
+        {
+          "title": "Des recommandations sans exécution",
+          "description": "Les rapports d'audit restent dans les tiroirs faute de ressources ou de méthode pour les appliquer."
+        },
+        {
+          "title": "Des équipes non préparées",
+          "description": "Les techniciens et managers n'ont pas été formés aux nouvelles pratiques recommandées."
+        },
+        {
+          "title": "Pas de processus structurés",
+          "description": "L'organisation du garage ou de la maintenance repose sur l'habitude, pas sur des procédures claires."
+        },
+        {
+          "title": "Aucun outil de pilotage",
+          "description": "Pas de tableau de bord, pas de KPIs, pas de suivi : impossible de mesurer les progrès."
+        }
+      ]
+    },
+    "chantiers": {
+      "subtitle": "Nos chantiers",
+      "title": "Ce que couvre l'accompagnement IFMS",
+      "description": "Nous intervenons sur tous les leviers opérationnels nécessaires à la transformation de votre maintenance et de votre flotte.",
+      "items": [
+        {
+          "title": "Organisation du garage",
+          "description": "Structuration des espaces, flux de travail, postes et responsabilités."
+        },
+        {
+          "title": "Processus de maintenance",
+          "description": "Mise en place de procédures préventives, curatives et de gestion des interventions."
+        },
+        {
+          "title": "Pilotage et KPIs",
+          "description": "Définition et déploiement d'indicateurs de performance opérationnelle."
+        },
+        {
+          "title": "Documentation technique",
+          "description": "Création de fiches, procédures, check-lists et supports de référence."
+        },
+        {
+          "title": "Montée en compétence RH",
+          "description": "Accompagnement des équipes terrain : rôles, formations ciblées, encadrement."
+        },
+        {
+          "title": "Outils et digitalisation",
+          "description": "Déploiement d'outils de suivi, GMAO, tableaux de bord adaptés au contexte."
+        }
+      ]
+    },
+    "phases": {
+      "subtitle": "Notre méthode",
+      "title": "Un accompagnement en 4 phases",
+      "description": "De l'analyse des recommandations à l'autonomie de votre organisation.",
+      "items": [
+        {
+          "title": "Cadrage",
+          "description": "Analyse des recommandations existantes, définition des priorités et du périmètre d'intervention."
+        },
+        {
+          "title": "Structuration",
+          "description": "Conception des processus, organigrammes, procédures et outils adaptés à votre contexte."
+        },
+        {
+          "title": "Déploiement",
+          "description": "Mise en œuvre terrain avec les équipes : formation, accompagnement, ajustements en temps réel."
+        },
+        {
+          "title": "Autonomie",
+          "description": "Transfert de compétences, validation des acquis et mise en place du suivi autonome."
+        }
+      ]
+    },
+    "results": {
+      "subtitle": "Résultats",
+      "title": "Ce que vous obtenez concrètement",
+      "description": "À la fin de l'accompagnement, votre organisation dispose de fondations solides pour performer durablement.",
+      "items": [
+        "Un garage ou un atelier structuré avec des processus clairs",
+        "Des équipes formées et opérationnelles sur les nouvelles pratiques",
+        "Des indicateurs de performance en place et suivis",
+        "Une documentation technique exploitable au quotidien",
+        "Une organisation capable de fonctionner sans dépendance externe",
+        "Des coûts de maintenance maîtrisés et une disponibilité améliorée"
+      ]
+    },
+    "whyIfms": {
+      "subtitle": "Notre différence",
+      "title": "Pourquoi choisir IFMS pour votre accompagnement",
+      "items": [
+        {
+          "title": "Continuité audit → action",
+          "description": "IFMS est le seul acteur qui audite ET accompagne la mise en œuvre. Pas de rupture entre le constat et la transformation."
+        },
+        {
+          "title": "Expertise terrain africaine",
+          "description": "Nos consultants connaissent les réalités opérationnelles du continent : contraintes logistiques, RH, environnement."
+        },
+        {
+          "title": "Résultats mesurables",
+          "description": "Chaque accompagnement est piloté par des KPIs concrets, pas par des livrables théoriques."
+        },
+        {
+          "title": "Transfert de compétences",
+          "description": "L'objectif est l'autonomie de votre organisation, pas la dépendance à un consultant."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Prêt à transformer vos recommandations en résultats ?",
+      "description": "Contactez-nous pour définir ensemble le périmètre et le calendrier de votre accompagnement opérationnel.",
+      "ctaSecondary": "Découvrir l'Audit Complet"
+    }
+  },
+  "diagnosticPage": {
+    "hero": {
+      "subtitle": "Offre d'entrée IFMS",
+      "title": "5 jours pour voir clair dans votre flotte",
+      "description": "Le Diagnostic Flash IFMS est une lecture initiale, rapide et structurée de votre situation sur les 4 piliers obligatoires (Flotte, Garage, Organisation, HSE). En 5 jours, obtenez un premier positionnement de maturité, vos priorités et des quick wins — sans engagement lourd. Module Énergie disponible en complément.",
+      "cta": "Demander un Diagnostic Flash",
+      "ctaSecondary": "Découvrir l'Audit Complet"
+    },
+    "problems": {
+      "subtitle": "Vous reconnaissez ces situations ?",
+      "title": "Les signaux qui doivent vous alerter",
+      "description": "Si un ou plusieurs de ces problèmes vous concernent, un Diagnostic Flash est le premier pas pour reprendre le contrôle.",
+      "items": [
+        {
+          "title": "Coûts de maintenance en hausse",
+          "description": "Vos dépenses augmentent sans visibilité sur les causes réelles ni sur les leviers d'optimisation."
+        },
+        {
+          "title": "Pannes répétitives non maîtrisées",
+          "description": "Les mêmes problèmes reviennent, les immobilisations s'accumulent, l'activité en souffre."
+        },
+        {
+          "title": "Manque de données fiables",
+          "description": "Pas de suivi structuré, pas d'indicateurs, pas de base solide pour décider."
+        },
+        {
+          "title": "Organisation floue",
+          "description": "Rôles mal définis, processus informels, aucun référentiel d'intervention clair."
+        }
+      ]
+    },
+    "sectors": {
+      "subtitle": "Pour qui ?",
+      "title": "Cette offre s'adresse à vous si...",
+      "description": "Toute organisation disposant d'une flotte de véhicules, d'un atelier, de générateurs ou d'équipements motorisés critiques.",
+      "items": [
+        {
+          "label": "ONG & Humanitaire"
+        },
+        {
+          "label": "Mines & Énergie"
+        },
+        {
+          "label": "BTP & Construction"
+        },
+        {
+          "label": "Transport & Logistique"
+        },
+        {
+          "label": "Industrie"
+        },
+        {
+          "label": "Institutions & Parapublic"
+        }
+      ]
+    },
+    "axes": {
+      "subtitle": "Ce que nous analysons",
+      "title": "6 axes d'analyse en 5 jours",
+      "description": "Le Diagnostic Flash couvre le socle obligatoire (Flotte, Garage/Atelier, Organisation, HSE) à travers 6 axes de lecture. Le module Énergie peut être ajouté en complément.",
+      "scopeNote": "Socle inclus : Flotte · Garage · Organisation · HSE | Module optionnel : Énergie",
+      "items": [
+        {
+          "title": "État de la flotte",
+          "description": "Inventaire, âge, kilométrage, état général et taux de disponibilité de vos véhicules et équipements."
+        },
+        {
+          "title": "Organisation maintenance",
+          "description": "Processus en place, planification préventive, gestion des interventions correctives."
+        },
+        {
+          "title": "Ressources humaines techniques",
+          "description": "Compétences disponibles, charge de travail, besoins en formation ou en recrutement."
+        },
+        {
+          "title": "Gestion des coûts",
+          "description": "Structure des dépenses, achats de pièces, sous-traitance, contrats fournisseurs."
+        },
+        {
+          "title": "Documentation & traçabilité",
+          "description": "Existence et qualité des historiques, fiches véhicules, rapports d'intervention."
+        },
+        {
+          "title": "Pilotage & indicateurs",
+          "description": "KPI suivis, tableaux de bord existants, capacité à mesurer la performance."
+        }
+      ]
+    },
+    "deliverables": {
+      "subtitle": "Ce que vous recevez",
+      "title": "Des livrables concrets et actionnables",
+      "items": [
+        "Rapport de synthèse avec premier positionnement de maturité",
+        "Cartographie des forces et faiblesses identifiées",
+        "Liste des quick wins activables immédiatement",
+        "Recommandations prioritaires à court terme",
+        "Orientation vers un audit complet si un diagnostic approfondi est nécessaire"
+      ]
+    },
+    "comparison": {
+      "subtitle": "Flash ou Complet ?",
+      "title": "Choisissez la formule adaptée à votre besoin",
+      "description": "Le Diagnostic Flash est l'offre d'entrée idéale. L'Audit Complet va plus loin pour les projets de transformation structurelle.",
+      "flashLabel": "Diagnostic Flash",
+      "completLabel": "Audit Complet",
+      "ctaComplet": "En savoir plus sur l'Audit Complet",
+      "rows": [
+        {
+          "label": "Durée",
+          "flash": "5 jours ouvrés",
+          "complet": "2 à 4 semaines"
+        },
+        {
+          "label": "Périmètre",
+          "flash": "Lecture initiale des 6 axes",
+          "complet": "Analyse exhaustive"
+        },
+        {
+          "label": "Livrables",
+          "flash": "Rapport de synthèse + quick wins",
+          "complet": "Rapport détaillé + feuille de route complète"
+        },
+        {
+          "label": "Objectif",
+          "flash": "Dégager les priorités et orienter la décision",
+          "complet": "Structurer un plan de transformation"
+        },
+        {
+          "label": "Idéal pour",
+          "flash": "Première prise de contact / besoin urgent",
+          "complet": "Projet de restructuration en profondeur"
+        }
+      ]
+    },
+    "whyIfms": {
+      "subtitle": "Pourquoi IFMS",
+      "title": "Un cabinet de terrain, pas un cabinet de théorie",
+      "items": [
+        "Expertise terrain construite dans la durée en Afrique",
+        "Méthodologie éprouvée, pas de théorie abstraite",
+        "Consultants spécialisés flotte, garage et maintenance",
+        "Approche pragmatique orientée résultats rapides",
+        "Outils propriétaires pour fiabiliser le diagnostic",
+        "Indépendance totale vis-à-vis des fournisseurs"
+      ]
+    },
+    "cta": {
+      "title": "Prêt à voir clair dans votre flotte ?",
+      "description": "Demandez votre Diagnostic Flash IFMS. Résultats concrets en 5 jours ouvrés, sans engagement lourd.",
+      "ctaSecondary": "Nous contacter"
+    }
+  },
+  "auditCompletPage": {
+    "hero": {
+      "subtitle": "Offre avancée IFMS",
+      "title": "Un diagnostic approfondi pour transformer durablement vos opérations",
+      "description": "L'Audit Complet IFMS est une analyse approfondie couvrant le socle obligatoire (Flotte, Garage, Organisation, HSE) sur 2 à 4 semaines. Scoring multicritère par domaine, diagnostic des causes racines, plan d'actions priorisé et feuille de route stratégique sur 12 à 24 mois. Module Énergie disponible en complément.",
+      "cta": "Demander un Audit Complet",
+      "ctaSecondary": "Commencer par un Diagnostic Flash"
+    },
+    "triggers": {
+      "subtitle": "Quand passer à l'Audit Complet ?",
+      "title": "Les situations qui exigent une analyse approfondie",
+      "description": "Le Diagnostic Flash donne une vision rapide. L'Audit Complet va plus loin quand les enjeux l'exigent.",
+      "items": [
+        {
+          "title": "Le Diagnostic Flash a révélé des enjeux profonds",
+          "description": "Les quick wins ne suffisent pas. Vous avez besoin d'une analyse exhaustive pour agir sur les causes racines."
+        },
+        {
+          "title": "Vous préparez une restructuration",
+          "description": "Réorganisation d'atelier, changement de prestataire, internalisation ou externalisation de la maintenance."
+        },
+        {
+          "title": "Vous gérez plusieurs sites ou bases",
+          "description": "La complexité multi-sites exige un diagnostic transversal pour harmoniser les pratiques et les coûts."
+        },
+        {
+          "title": "Vous avez besoin d'une feuille de route",
+          "description": "Votre direction attend un plan clair, chiffré et priorisé pour les 12 à 24 prochains mois."
+        }
+      ]
+    },
+    "perimeters": {
+      "subtitle": "Périmètre d'intervention",
+      "title": "Socle obligatoire + domaines spécialisés",
+      "description": "L'Audit Complet couvre les 4 piliers obligatoires (Flotte, Garage, Organisation, HSE) et des domaines transversaux. Le module Énergie est disponible en complément sur chiffrage additionnel.",
+      "scopeNote": "Socle inclus : Flotte · Garage · Organisation · HSE | Module optionnel : Énergie",
+      "items": [
+        {
+          "title": "État & composition de la flotte",
+          "description": "Inventaire exhaustif, âge, état, taux de disponibilité, adéquation parc/besoins."
+        },
+        {
+          "title": "Organisation maintenance",
+          "description": "Processus, planification préventive/corrective, gestion des urgences, sous-traitance."
+        },
+        {
+          "title": "Atelier & infrastructures",
+          "description": "Capacité, équipements, outillage, aménagement, conformité sécurité."
+        },
+        {
+          "title": "Ressources humaines techniques",
+          "description": "Effectifs, compétences, polyvalence, charge, besoins en formation ou recrutement."
+        },
+        {
+          "title": "Structure des coûts",
+          "description": "Dépenses maintenance, pièces, sous-traitance, contrats, TCO par véhicule/équipement."
+        },
+        {
+          "title": "Documentation & traçabilité",
+          "description": "Historiques, fiches véhicules, bons de travail, rapports, conformité documentaire."
+        },
+        {
+          "title": "Pilotage & KPI",
+          "description": "Indicateurs suivis, tableaux de bord, capacité de mesure et de décision."
+        },
+        {
+          "title": "Gestion des pièces de rechange",
+          "description": "Stock, approvisionnement, rotation, valorisation, ruptures et surstocks."
+        },
+        {
+          "title": "Évaluation des conducteurs & discipline opérationnelle",
+          "description": "Évaluation des chauffeurs et conducteurs d'engins, pratiques de conduite, discipline d'exploitation, impact sur carburant, usure, sécurité et disponibilité."
+        }
+      ]
+    },
+    "phases": {
+      "subtitle": "Déroulement",
+      "title": "Une mission structurée en 5 phases",
+      "description": "De la préparation à la restitution, chaque étape suit un processus rigoureux et éprouvé.",
+      "items": [
+        {
+          "step": "01",
+          "title": "Cadrage & préparation",
+          "description": "Définition du périmètre, collecte documentaire, planification des visites terrain."
+        },
+        {
+          "step": "02",
+          "title": "Diagnostic terrain",
+          "description": "Inspections, entretiens avec les équipes, observation des processus, relevés de données."
+        },
+        {
+          "step": "03",
+          "title": "Analyse & scoring",
+          "description": "Évaluation multicritère par axe, identification des écarts, benchmarking sectoriel."
+        },
+        {
+          "step": "04",
+          "title": "Recommandations",
+          "description": "Plan d'actions priorisé, quick wins, chantiers structurels, estimations d'impact."
+        },
+        {
+          "step": "05",
+          "title": "Restitution & feuille de route",
+          "description": "Présentation à la direction, rapport détaillé, roadmap 12-24 mois, indicateurs de suivi."
+        }
+      ]
+    },
+    "deliverables": {
+      "subtitle": "Ce que vous recevez",
+      "title": "Des livrables décisionnels complets",
+      "items": [
+        "Rapport d'audit détaillé avec scoring par domaine",
+        "Cartographie complète des forces et faiblesses",
+        "Analyse des écarts par rapport aux standards métier",
+        "Plan d'actions priorisé (court, moyen et long terme)",
+        "Feuille de route opérationnelle 12 à 24 mois",
+        "Estimations d'impact et de gains potentiels",
+        "Recommandations de formation et de recrutement",
+        "Préconisations outils et digitalisation"
+      ]
+    },
+    "values": {
+      "subtitle": "Valeur pour votre organisation",
+      "title": "Ce que l'Audit Complet change concrètement",
+      "items": [
+        {
+          "title": "Décisions éclairées",
+          "description": "Votre direction dispose d'un état des lieux objectif et chiffré pour arbitrer."
+        },
+        {
+          "title": "Gains mesurables",
+          "description": "Chaque recommandation est associée à un impact estimé sur les coûts et la disponibilité."
+        },
+        {
+          "title": "Vision à 24 mois",
+          "description": "Une feuille de route concrète pour structurer la transformation étape par étape."
+        },
+        {
+          "title": "Réduction des risques",
+          "description": "Identification des vulnérabilités critiques avant qu'elles ne deviennent des crises."
+        }
+      ]
+    },
+    "sectors": {
+      "subtitle": "Secteurs d'intervention",
+      "title": "Des audits adaptés à votre réalité opérationnelle",
+      "items": [
+        {
+          "label": "ONG & Humanitaire"
+        },
+        {
+          "label": "Mines & Énergie"
+        },
+        {
+          "label": "BTP & Construction"
+        },
+        {
+          "label": "Transport & Logistique"
+        },
+        {
+          "label": "Industrie"
+        },
+        {
+          "label": "Institutions & Parapublic"
+        }
+      ]
+    },
+    "comparison": {
+      "subtitle": "Flash ou Complet ?",
+      "title": "Deux niveaux de diagnostic selon vos enjeux",
+      "description": "Le Diagnostic Flash est l'offre d'entrée idéale. L'Audit Complet est la réponse pour les projets de transformation structurelle.",
+      "flashLabel": "Diagnostic Flash",
+      "completLabel": "Audit Complet",
+      "ctaFlash": "Découvrir le Diagnostic Flash",
+      "rows": [
+        {
+          "label": "Durée",
+          "flash": "5 jours ouvrés",
+          "complet": "2 à 4 semaines"
+        },
+        {
+          "label": "Périmètre",
+          "flash": "Lecture initiale rapide",
+          "complet": "Analyse exhaustive multicritère"
+        },
+        {
+          "label": "Profondeur",
+          "flash": "Repérage des signaux faibles",
+          "complet": "Diagnostic des causes racines"
+        },
+        {
+          "label": "Livrables",
+          "flash": "Synthèse + quick wins",
+          "complet": "Rapport détaillé + feuille de route 12-24 mois"
+        },
+        {
+          "label": "Scoring",
+          "flash": "Premier positionnement",
+          "complet": "Par domaine avec benchmarks"
+        },
+        {
+          "label": "Objectif",
+          "flash": "Dégager les priorités rapidement",
+          "complet": "Structurer un plan de transformation"
+        },
+        {
+          "label": "Idéal pour",
+          "flash": "Première prise de contact",
+          "complet": "Projet de restructuration en profondeur"
+        }
+      ]
+    },
+    "whyIfms": {
+      "subtitle": "Pourquoi IFMS",
+      "title": "L'expertise terrain au service de vos décisions",
+      "items": [
+        "Expertise terrain construite dans la durée en Afrique",
+        "Méthodologie structurée et éprouvée sur le terrain",
+        "Équipe de consultants spécialisés flotte, garage et maintenance",
+        "Outils propriétaires pour fiabiliser chaque diagnostic",
+        "Approche orientée résultats et gains mesurables",
+        "Indépendance totale vis-à-vis des fournisseurs et équipementiers"
+      ]
+    },
+    "cta": {
+      "title": "Prêt à structurer la performance de votre flotte ?",
+      "description": "Demandez votre Audit Complet IFMS. Diagnostic approfondi, feuille de route stratégique et recommandations actionnables.",
+      "ctaSecondary": "Nous contacter"
+    }
+  },
+  "methodologiePage": {
+    "hero": {
+      "subtitle": "Notre méthodologie",
+      "title": "Une méthode terrain pour des résultats durables",
+      "description": "Comment IFMS structure ses interventions pour produire des diagnostics fiables, des accompagnements crédibles et des transformations mesurables.",
+      "cta": "Demander un diagnostic",
+      "ctaSecondary": "Nous contacter"
+    },
+    "noMethod": {
+      "subtitle": "Le constat",
+      "title": "Sans méthode, pas de résultat durable",
+      "description": "Trop d'interventions restent sans effet parce qu'elles manquent de structure, de rigueur et de continuité.",
+      "items": [
+        {
+          "title": "Diagnostics superficiels",
+          "description": "Sans grille structurée, les constats restent flous, subjectifs et non priorisés."
+        },
+        {
+          "title": "Recommandations sans suite",
+          "description": "Des rapports volumineux mais pas de feuille de route actionnable."
+        },
+        {
+          "title": "Dépendance aux consultants",
+          "description": "L'organisation ne sait pas continuer seule après la fin de la mission."
+        },
+        {
+          "title": "Pas de mesure du progrès",
+          "description": "Impossible de savoir si la situation s'améliore réellement sans indicateurs de référence."
+        }
+      ]
+    },
+    "principles": {
+      "subtitle": "Nos principes",
+      "title": "Les principes qui guident chaque intervention IFMS",
+      "items": [
+        {
+          "title": "Observation terrain",
+          "description": "Tout commence par l'observation directe : atelier, garage, flotte, équipes. Pas de diagnostic à distance."
+        },
+        {
+          "title": "Analyse factuelle",
+          "description": "Chaque constat est documenté, scoré et priorisé selon des critères objectifs, pas des impressions."
+        },
+        {
+          "title": "Action orientée résultat",
+          "description": "Les recommandations sont concrètes, hiérarchisées et assorties d'un plan de mise en œuvre réaliste."
+        },
+        {
+          "title": "Transfert de compétences",
+          "description": "L'objectif est l'autonomie du client. Chaque mission inclut une dimension de renforcement des capacités."
+        }
+      ]
+    },
+    "steps": {
+      "subtitle": "Notre démarche",
+      "title": "Observer, Analyser, Agir, Pérenniser",
+      "description": "Une démarche en 4 temps qui structure chaque mission IFMS, du premier constat jusqu'à l'autonomie du client.",
+      "items": [
+        {
+          "step": "01",
+          "title": "Observer",
+          "description": "Visite terrain, collecte de données, entretiens avec les équipes. Comprendre la réalité avant de recommander."
+        },
+        {
+          "step": "02",
+          "title": "Analyser",
+          "description": "Scoring multi-critères, identification des écarts, benchmarking et priorisation des constats."
+        },
+        {
+          "step": "03",
+          "title": "Agir",
+          "description": "Plan d'action structuré, accompagnement à la mise en œuvre, formation des équipes et déploiement des outils."
+        },
+        {
+          "step": "04",
+          "title": "Pérenniser",
+          "description": "Indicateurs de suivi, transfert de compétences, autonomisation progressive et amélioration continue."
+        }
+      ]
+    },
+    "maturity": {
+      "subtitle": "Grille de lecture",
+      "title": "4 niveaux de maturité pour calibrer nos interventions",
+      "description": "Chaque organisation a un niveau de départ différent. Le Diagnostic Flash donne un premier positionnement. L'Audit Complet affine le scoring par domaine. L'accompagnement IFMS PREMIUM pilote la montée en maturité dans la durée.",
+      "levelLabel": "Niveau",
+      "items": [
+        {
+          "niveau": "1",
+          "title": "Stabilisation",
+          "description": "Poser les fondamentaux : inventaire des actifs, organisation minimale de l'atelier, premières procédures."
+        },
+        {
+          "niveau": "2",
+          "title": "Structuration",
+          "description": "Normaliser les processus : maintenance préventive, gestion des stocks, rôles définis, documentation."
+        },
+        {
+          "niveau": "3",
+          "title": "Pilotage",
+          "description": "Mesurer et piloter : KPI opérationnels, tableaux de bord, reporting, analyse des coûts."
+        },
+        {
+          "niveau": "4",
+          "title": "Optimisation",
+          "description": "Viser l'excellence : amélioration continue, benchmarking, digitalisation avancée, gouvernance mature."
+        }
+      ]
+    },
+    "ctaMid": {
+      "title": "Où en est votre organisation ?",
+      "description": "Un Diagnostic Flash permet d'évaluer rapidement votre niveau de maturité et d'identifier vos priorités."
+    },
+    "tools": {
+      "subtitle": "Outils et méthode",
+      "title": "Chaque étape est soutenue par un outil dédié",
+      "description": "Nos plateformes propriétaires ne remplacent pas la méthode : elles la renforcent.",
+      "items": [
+        {
+          "name": "IFMS Audit Hub",
+          "role": "Structure les phases Observer et Analyser avec des grilles de scoring et des rapports automatisés."
+        },
+        {
+          "name": "Fleet Maintainer Pro",
+          "role": "Soutient les phases Agir et Pérenniser avec le pilotage de la maintenance et de la flotte."
+        },
+        {
+          "name": "IFMS Talent",
+          "role": "Renforce la phase Agir en sécurisant le recrutement des profils techniques nécessaires."
+        },
+        {
+          "name": "IFMS Skills Academy",
+          "role": "Alimente les phases Agir et Pérenniser en développant les compétences des équipes."
+        }
+      ],
+      "cta": "Découvrir nos outils"
+    },
+    "benefits": {
+      "subtitle": "Résultats",
+      "title": "Ce que notre méthode change pour vous",
+      "items": [
+        "Des interventions reproductibles et comparables d'un site à l'autre",
+        "Des recommandations priorisées, pas une liste de souhaits",
+        "Une feuille de route réaliste avec des jalons mesurables",
+        "L'autonomie progressive de vos équipes après la mission",
+        "La capacité de mesurer objectivement vos progrès"
+      ]
+    },
+    "ctaFinal": {
+      "title": "Découvrez notre méthode en action",
+      "description": "Demandez un diagnostic pour voir comment notre approche structurée s'applique à votre contexte."
+    }
+  },
+  "nosOutilsPage": {
+    "hero": {
+      "subtitle": "Nos outils propriétaires",
+      "title": "Des outils propriétaires au service de vos opérations",
+      "description": "IFMS combine expertise terrain et plateformes digitales pour structurer, piloter et pérenniser vos performances maintenance et flotte.",
+      "cta": "Demander un diagnostic",
+      "ctaSecondary": "Nous contacter"
+    },
+    "whyProprietary": {
+      "subtitle": "Notre approche",
+      "title": "Pourquoi IFMS s'appuie sur des outils propriétaires",
+      "description": "Parce qu'un diagnostic sans outil structuré reste un avis. Parce qu'un accompagnement sans plateforme de suivi reste une intention. Nos outils transforment chaque mission en résultat mesurable."
+    },
+    "tools": [
+      {
+        "name": "IFMS Audit Hub",
+        "tagline": "Le moteur de diagnostic structuré IFMS",
+        "description": "Plateforme propriétaire d'audit et de diagnostic qui structure l'ensemble du processus : collecte de données terrain, scoring multi-critères, constats hiérarchisés, recommandations priorisées et génération automatisée de rapports.",
+        "benefices": [
+          "Audits reproductibles et méthodologiquement rigoureux",
+          "Rapports structurés avec scoring et priorisation",
+          "Modules spécialisés Contamination & Analyses d'huile intégrés",
+          "Traçabilité complète de chaque constat et recommandation",
+          "Comparabilité entre sites, missions ou périodes"
+        ],
+        "offres": [
+          {
+            "label": "Diagnostic Flash",
+            "href": "/diagnostic-flash"
+          },
+          {
+            "label": "Audit Complet",
+            "href": "/audit-complet"
+          },
+          {
+            "label": "Audit Contamination",
+            "href": "/audit-contamination"
+          },
+          {
+            "label": "Analyses d'huile",
+            "href": "/audit-contamination#analyses"
+          }
+        ],
+        "cta": {
+          "type": "demo",
+          "href": "/request-demo?tool=audit-hub"
+        }
+      },
+      {
+        "name": "Fleet Maintainer Pro",
+        "tagline": "L'outil de pilotage maintenance et flotte",
+        "description": "Plateforme de gestion opérationnelle déployée dans le cadre des programmes d'accompagnement IFMS. Permet de piloter la maintenance, suivre la flotte, structurer l'atelier et mesurer la performance avec des indicateurs terrain.",
+        "benefices": [
+          "Pilotage en temps réel de la maintenance et de la flotte",
+          "Digitalisation progressive des processus atelier",
+          "Tableaux de bord et KPI adaptés au contexte",
+          "Continuité entre la mission IFMS et l'autonomie du client"
+        ],
+        "offres": [
+          {
+            "label": "Accompagnement",
+            "href": "/accompagnement"
+          }
+        ],
+        "link": "/fleet-management",
+        "cta": {
+          "type": "demo",
+          "href": "/request-demo?tool=fleet-maintainer"
+        }
+      },
+      {
+        "name": "IFMS Talent",
+        "tagline": "La plateforme de recrutement technique",
+        "description": "Outil de sourcing, d'évaluation et de présélection de profils techniques. Permet de structurer le processus de recrutement avec des tests métier, des grilles d'évaluation et un suivi de candidatures adapté aux profils terrain.",
+        "benefices": [
+          "Évaluation technique structurée des candidats",
+          "Base de profils métiers qualifiés en Afrique",
+          "Réduction du risque de recrutement inadapté",
+          "Traçabilité du processus de sélection"
+        ],
+        "offres": [
+          {
+            "label": "Recrutement",
+            "href": "/recrutement"
+          }
+        ],
+        "cta": {
+          "type": "platform",
+          "href": "https://talent.ifleet-support.com"
+        }
+      },
+      {
+        "name": "IFMS Skills Academy",
+        "tagline": "La plateforme de formation et certification",
+        "description": "Environnement de formation en ligne et blended, dédié à la montée en compétences des équipes techniques et d'encadrement. Modules métier, évaluations, certifications et suivi de progression.",
+        "benefices": [
+          "Parcours de formation structurés par métier",
+          "Évaluations et certifications intégrées",
+          "Suivi individuel de la montée en compétences",
+          "Complémentarité présentiel / en ligne"
+        ],
+        "offres": [
+          {
+            "label": "Formation",
+            "href": "/formation"
+          }
+        ],
+        "cta": {
+          "type": "platform",
+          "href": "https://skills-academy.ifleet-support.com"
+        }
+      }
+    ],
+    "benefitsLabel": "Ce que cela apporte",
+    "servingLabel": "Au service de",
+    "discoverPlatform": "Découvrir la plateforme",
+    "viewPlatform": "Voir la plateforme",
+    "requestDemo": "Demander une démo",
+    "ctaMid": {
+      "title": "Envie de voir nos outils en action ?",
+      "description": "Demandez un diagnostic pour découvrir comment nos plateformes structurent chaque étape de nos missions."
+    },
+    "clientBenefits": {
+      "subtitle": "Bénéfices client",
+      "title": "Ce que nos outils changent pour vous",
+      "items": [
+        {
+          "title": "Structuration des interventions",
+          "description": "Chaque mission IFMS s'appuie sur un outil dédié qui garantit rigueur, traçabilité et reproductibilité."
+        },
+        {
+          "title": "Continuité opérationnelle",
+          "description": "Les outils restent accessibles après la mission, assurant la pérennité des acquis et l'autonomie du client."
+        },
+        {
+          "title": "Livrables exploitables",
+          "description": "Rapports, tableaux de bord, évaluations : des sorties concrètes, pas des présentations théoriques."
+        },
+        {
+          "title": "Qualité et transparence",
+          "description": "Le client voit le processus, les données et les résultats. Pas de boîte noire."
+        }
+      ]
+    },
+    "whyDifferent": {
+      "subtitle": "Notre différence",
+      "title": "Pourquoi cette approche distingue IFMS",
+      "items": [
+        {
+          "title": "Ni cabinet pur, ni éditeur logiciel",
+          "description": "IFMS combine l'expertise métier d'un cabinet spécialisé et la capacité d'outillage d'un éditeur. Les deux se renforcent."
+        },
+        {
+          "title": "Outils conçus par des praticiens",
+          "description": "Chaque plateforme est née du terrain, pas d'un laboratoire. Elles répondent à des problèmes réels de maintenance et de flotte."
+        },
+        {
+          "title": "Approche intégrée et cohérente",
+          "description": "Audit, accompagnement, formation, recrutement : chaque outil s'inscrit dans une logique globale d'amélioration continue."
+        }
+      ]
+    },
+    "ctaFinal": {
+      "title": "Structurez vos opérations avec les bons outils",
+      "description": "Découvrez comment IFMS peut vous accompagner avec des outils adaptés à vos réalités terrain."
+    }
+  },
+  "secteursPage": {
+    "hero": {
+      "subtitle": "Secteurs d'intervention",
+      "title": "Chaque secteur a ses contraintes, IFMS a les réponses",
+      "description": "Une expertise terrain adaptée à vos réalités opérationnelles : flotte, maintenance, atelier, compétences et pilotage.",
+      "cta": "Demander un diagnostic",
+      "ctaSecondary": "Nous contacter"
+    },
+    "intro": {
+      "subtitle": "Approche sectorielle",
+      "title": "Pourquoi une approche par secteur",
+      "description": "Les enjeux de maintenance, de flotte et de compétences varient considérablement d'un secteur à l'autre. IFMS adapte ses méthodes, ses outils et ses recommandations à chaque contexte opérationnel."
+    },
+    "challengesLabel": "Vos enjeux",
+    "offersLabel": "Offres IFMS adaptées",
+    "sectors": [
+      {
+        "name": "ONG & Humanitaire",
+        "description": "Flottes dispersées, véhicules de terrain, contraintes sécuritaires et réglementaires des bailleurs. La disponibilité des véhicules conditionne directement la capacité d'intervention.",
+        "enjeux": [
+          "Flottes vieillissantes et sous-entretenues",
+          "Pas de pilotage structuré de la maintenance",
+          "Mécaniciens non évalués ou peu formés",
+          "Exigences de conformité bailleurs (UE, USAID, UN)",
+          "Ateliers internes peu organisés"
+        ],
+        "offres": [
+          {
+            "label": "Diagnostic Flash",
+            "href": "/diagnostic-flash"
+          },
+          {
+            "label": "Audit Complet",
+            "href": "/audit-complet"
+          },
+          {
+            "label": "Accompagnement",
+            "href": "/accompagnement"
+          },
+          {
+            "label": "Formation",
+            "href": "/formation"
+          }
+        ]
+      },
+      {
+        "name": "Transport & Logistique",
+        "description": "Flottes de distribution, lignes longue distance, véhicules en rotation permanente. La performance logistique dépend de la disponibilité et de la fiabilité des actifs.",
+        "enjeux": [
+          "Taux d'immobilisation élevé",
+          "Coûts de maintenance non maîtrisés",
+          "Planification préventive insuffisante",
+          "Gestion kilométrique et conformité réglementaire",
+          "Turnover des chauffeurs et mécaniciens"
+        ],
+        "offres": [
+          {
+            "label": "Diagnostic Flash",
+            "href": "/diagnostic-flash"
+          },
+          {
+            "label": "Accompagnement",
+            "href": "/accompagnement"
+          },
+          {
+            "label": "Formation",
+            "href": "/formation"
+          },
+          {
+            "label": "Recrutement",
+            "href": "/recrutement"
+          }
+        ]
+      },
+      {
+        "name": "BTP & Construction",
+        "description": "Engins de chantier, véhicules utilitaires, ateliers décentralisés. Les pannes sur site génèrent des retards coûteux et des risques sécuritaires.",
+        "enjeux": [
+          "Pannes d'engins paralysant les chantiers",
+          "Ateliers de fortune sans procédures",
+          "Manque de traçabilité des interventions",
+          "Difficultés à recruter des mécaniciens qualifiés",
+          "Absence de KPI maintenance"
+        ],
+        "offres": [
+          {
+            "label": "Audit Complet",
+            "href": "/audit-complet"
+          },
+          {
+            "label": "Accompagnement",
+            "href": "/accompagnement"
+          },
+          {
+            "label": "Formation",
+            "href": "/formation"
+          },
+          {
+            "label": "Recrutement",
+            "href": "/recrutement"
+          }
+        ]
+      },
+      {
+        "name": "Industrie & Mines",
+        "description": "Actifs lourds, équipements critiques, environnements exigeants. L'arrêt d'un engin peut bloquer toute une chaîne de production.",
+        "enjeux": [
+          "Maintenance curative dominante sur actifs critiques",
+          "Compétences techniques insuffisantes en interne",
+          "Coûts de maintenance en hausse constante",
+          "Organisation atelier et magasin non optimisée",
+          "Risques HSE liés aux équipements"
+        ],
+        "offres": [
+          {
+            "label": "Audit Complet",
+            "href": "/audit-complet"
+          },
+          {
+            "label": "Accompagnement",
+            "href": "/accompagnement"
+          },
+          {
+            "label": "Formation",
+            "href": "/formation"
+          },
+          {
+            "label": "Recrutement",
+            "href": "/recrutement"
+          }
+        ]
+      },
+      {
+        "name": "Institutions & Projets",
+        "description": "Projets de développement, agences gouvernementales, programmes multi-sites. La gestion des actifs motorisés est souvent un angle mort des projets.",
+        "enjeux": [
+          "Flottes de projet sans cadre de gestion",
+          "Budgets maintenance non planifiés",
+          "Pas de capitalisation d'expérience entre projets",
+          "Exigences de reporting et de transparence",
+          "Besoin de structurer avant la fin du projet"
+        ],
+        "offres": [
+          {
+            "label": "Diagnostic Flash",
+            "href": "/diagnostic-flash"
+          },
+          {
+            "label": "Audit Complet",
+            "href": "/audit-complet"
+          },
+          {
+            "label": "Accompagnement",
+            "href": "/accompagnement"
+          }
+        ]
+      }
+    ],
+    "stats": {
+      "items": [
+        {
+          "value": "5",
+          "label": "Secteurs couverts"
+        },
+        {
+          "value": "5",
+          "label": "Domaines d'expertise"
+        },
+        {
+          "value": "4",
+          "label": "Outils propriétaires"
+        },
+        {
+          "value": "100%",
+          "label": "Focalisés sur l'Afrique"
+        }
+      ]
+    },
+    "whyIfms": {
+      "subtitle": "Notre différence",
+      "title": "Pourquoi IFMS comprend votre secteur",
+      "items": [
+        {
+          "title": "Ancrage terrain africain",
+          "description": "Une pratique forgée sur le terrain, au cœur des réalités opérationnelles africaines."
+        },
+        {
+          "title": "Approche intégrée",
+          "description": "Diagnostic, accompagnement, formation et recrutement dans une logique cohérente."
+        },
+        {
+          "title": "Expertise métier reconnue",
+          "description": "Des consultants qui comprennent la mécanique, la flotte et la maintenance."
+        },
+        {
+          "title": "Résultats mesurables",
+          "description": "KPI, plans d'action, livrables concrets à chaque mission."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Parlons de votre secteur",
+      "description": "Quel que soit votre environnement opérationnel, IFMS peut vous aider à structurer, professionnaliser et piloter votre maintenance."
+    }
+  },
+  "recrutementPage": {
+    "hero": {
+      "subtitle": "Recrutement technique sécurisé",
+      "title": "Recrutez les bons profils techniques, validés sur le terrain",
+      "description": "IFMS identifie, évalue et présélectionne les compétences métiers dont vous avez besoin — grâce à IFMS TALENT, notre vivier de profils techniques pré-qualifiés en Afrique.",
+      "cta": "Nous confier un recrutement",
+      "ctaSecondary": "Découvrir IFMS TALENT"
+    },
+    "risks": {
+      "subtitle": "Le constat",
+      "title": "Pourquoi les recrutements techniques échouent",
+      "description": "Recruter un profil technique sans évaluation terrain, c'est prendre un risque opérationnel majeur.",
+      "items": [
+        {
+          "title": "Profils inadaptés au terrain",
+          "description": "CV séduisants mais compétences réelles insuffisantes face aux exigences opérationnelles."
+        },
+        {
+          "title": "Délais de recrutement excessifs",
+          "description": "Processus longs qui retardent la mise en service des équipes et impactent la production."
+        },
+        {
+          "title": "Turnover élevé",
+          "description": "Mauvaise adéquation poste-profil entraînant des départs précoces et des coûts cachés."
+        },
+        {
+          "title": "Risques sécurité & conformité",
+          "description": "Un technicien mal évalué peut compromettre la sécurité, la maintenance et la disponibilité des équipements."
+        }
+      ]
+    },
+    "approach": {
+      "subtitle": "Notre approche",
+      "title": "Ce qui distingue IFMS d'un cabinet RH classique",
+      "description": "Nous ne faisons pas du sourcing CV. Nous validons des compétences métiers sur le terrain.",
+      "items": [
+        {
+          "title": "Expertise métier, pas RH généraliste",
+          "description": "Nos évaluateurs sont des experts techniques qui comprennent les réalités de l'atelier, du garage et du terrain."
+        },
+        {
+          "title": "Évaluation terrain, pas entretien CV",
+          "description": "Tests pratiques, mises en situation et validation par des professionnels du métier — pas de simples entretiens téléphoniques."
+        },
+        {
+          "title": "Vivier pré-qualifié via IFMS TALENT",
+          "description": "Un accès direct à notre base de profils techniques déjà évalués et validés sur le terrain africain."
+        },
+        {
+          "title": "Ancrage africain multi-pays",
+          "description": "Connaissance des marchés locaux, des réalités opérationnelles et des viviers de compétences par région."
+        }
+      ]
+    },
+    "profiles": {
+      "subtitle": "Profils métiers",
+      "title": "Les profils que nous recrutons pour vous",
+      "description": "Des techniciens de terrain aux responsables d'exploitation, nous couvrons l'ensemble de la chaîne technique.",
+      "items": [
+        {
+          "title": "Mécaniciens auto & PL"
+        },
+        {
+          "title": "Électromécaniciens"
+        },
+        {
+          "title": "Chefs d'atelier"
+        },
+        {
+          "title": "Logisticiens mécaniques"
+        },
+        {
+          "title": "Superviseurs techniques"
+        },
+        {
+          "title": "Responsables flotte & maintenance"
+        },
+        {
+          "title": "Chauffeurs PL/VL"
+        },
+        {
+          "title": "Conducteurs d'engins"
+        }
+      ]
+    },
+    "process": {
+      "subtitle": "Notre méthode",
+      "title": "Un processus en 4 étapes pour sécuriser vos recrutements",
+      "description": "De la définition du besoin à la présélection finale, chaque étape est pilotée par des experts métiers.",
+      "items": [
+        {
+          "step": "01",
+          "title": "Cadrage du besoin",
+          "description": "Analyse du poste, du contexte opérationnel, des compétences critiques et des conditions terrain."
+        },
+        {
+          "step": "02",
+          "title": "Sourcing via IFMS TALENT",
+          "description": "Identification de candidats qualifiés dans notre vivier pré-évalué et nos réseaux techniques en Afrique."
+        },
+        {
+          "step": "03",
+          "title": "Évaluation technique terrain",
+          "description": "Tests pratiques, mises en situation réelles et entretiens techniques pour valider les compétences opérationnelles."
+        },
+        {
+          "step": "04",
+          "title": "Présélection & recommandation",
+          "description": "Shortlist qualifiée avec dossier d'évaluation détaillé et recommandation argumentée pour chaque candidat."
+        }
+      ]
+    },
+    "talent": {
+      "subtitle": "Le moteur de notre recrutement",
+      "description": "Notre plateforme propriétaire de recrutement technique. Un vivier de profils métiers pré-qualifiés, évalués sur le terrain et prêts à être déployés sur vos opérations en Afrique.",
+      "stats": [
+        {
+          "value": "500+",
+          "label": "Profils techniques qualifiés"
+        },
+        {
+          "value": "12",
+          "label": "Pays couverts en Afrique"
+        },
+        {
+          "value": "92%",
+          "label": "Taux de rétention à 12 mois"
+        }
+      ],
+      "cta": "Accéder à IFMS TALENT"
+    },
+    "deliverables": {
+      "subtitle": "Livrables",
+      "title": "Ce que vous recevez concrètement",
+      "description": "Chaque mission de recrutement débouche sur des livrables exploitables immédiatement.",
+      "items": [
+        "Fiche de poste structurée et validée",
+        "Shortlist de candidats évalués techniquement",
+        "Rapport d'évaluation individuel par candidat",
+        "Recommandation argumentée avec scoring terrain",
+        "Accompagnement à l'intégration si besoin"
+      ]
+    },
+    "cta": {
+      "title": "Sécurisez vos prochains recrutements techniques",
+      "description": "Parlez-nous de votre besoin. IFMS identifie, évalue et présélectionne les profils adaptés à votre contexte opérationnel.",
+      "ctaSecondary": "Demander un diagnostic"
+    },
+    "crossSellFormation": {
+      "text": "Vos recrutements sont sécurisés. Pour ancrer durablement les compétences, découvrez nos parcours certifiants via IFMS Skills Academy.",
+      "cta": "Découvrir l'offre Formation"
+    },
+    "notFound": {
+      "title": "404",
+      "message": "Oups ! Page introuvable",
+      "backHome": "Retour à l'accueil"
+    },
+    "mentionsLegales": {
+      "title": "Mentions légales",
+      "s1title": "1. Éditeur du site",
+      "s1intro": "Le présent site internet <strong>ifleet-support.com</strong> est édité par :",
+      "s1denomination": "Dénomination :",
+      "s1denominationVal": "International Fleet Management Support (IFMS)",
+      "s1forme": "Forme juridique :",
+      "s1formeVal": "Société à responsabilité limitée",
+      "s1siege": "Siège social :",
+      "s1siegeVal": "01 BP 13461 Abidjan 01 – Côte d'Ivoire",
+      "s1rccm": "RCCM :",
+      "s1rccmVal": "CI-ABJ-03-2021-B13-06616",
+      "s1idu": "IDU :",
+      "s1iduVal": "CI-2021-0012013N",
+      "s1directeur": "Directeur de la publication :",
+      "s1directeurVal": "M. Okaingni Jean-Yves, Directeur Général",
+      "s1email": "Email :",
+      "s1emailVal": "contact@ifleet-support.com",
+      "s1tel": "Téléphone :",
+      "s1telVal": "+225 07 08 76 45 26 / +225 05 95 82 37 78",
+      "s2title": "2. Hébergement",
+      "s2intro": "Le site est hébergé par :",
+      "s2hebergeur": "Hébergeur :",
+      "s2hebergeurVal": "NameHero",
+      "s2site": "Site web :",
+      "s3title": "3. Propriété intellectuelle",
+      "s3p1": "L'ensemble des contenus présents sur le site ifleet-support.com (textes, images, logos, graphismes, icônes, vidéos, marques) est la propriété exclusive d'IFMS ou de ses partenaires et est protégé par les lois ivoiriennes et internationales relatives à la propriété intellectuelle.",
+      "s3p2": "Toute reproduction, représentation, modification, publication ou adaptation de tout ou partie des éléments du site, quel que soit le moyen ou le procédé utilisé, est interdite sans autorisation écrite préalable d'IFMS.",
+      "s4title": "4. Données personnelles",
+      "s4p1": "Les données personnelles collectées sur ce site sont traitées conformément à l'Ordonnance n°2012-293 du 21 mars 2012 relative à la protection des données à caractère personnel en Côte d'Ivoire.",
+      "s4p2": "Pour en savoir plus, consultez notre",
+      "s4link": "Politique de confidentialité",
+      "s5title": "5. Limitation de responsabilité",
+      "s5p1": "IFMS s'efforce d'assurer l'exactitude et la mise à jour des informations diffusées sur ce site. Toutefois, IFMS ne peut garantir l'exactitude, la précision ou l'exhaustivité des informations mises à disposition.",
+      "s5p2": "IFMS décline toute responsabilité pour tout dommage résultant de l'utilisation du site ou de l'impossibilité d'y accéder.",
+      "s6title": "6. Liens hypertextes",
+      "s6p1": "Le site peut contenir des liens vers des sites partenaires ou tiers (plateformes IFMS Skills Academy, IFMS TALENT, Fleet Maintainer Pro). IFMS ne saurait être tenu responsable du contenu de ces sites externes.",
+      "s7title": "7. Droit applicable",
+      "s7p1": "Les présentes mentions légales sont soumises au droit ivoirien. En cas de litige, et après tentative de résolution amiable, les tribunaux compétents d'Abidjan seront seuls compétents.",
+      "lastUpdate": "Dernière mise à jour : avril 2025"
+    },
+    "privacyPolicy": {
+      "title": "Politique de confidentialité",
+      "intro": "La présente politique de confidentialité décrit comment International Fleet Management Support (IFMS) collecte, utilise et protège les données personnelles des utilisateurs du site ifleet-support.com, conformément à l'Ordonnance n°2012-293 du 21 mars 2012 relative à la protection des données à caractère personnel en République de Côte d'Ivoire.",
+      "s1title": "1. Responsable du traitement",
+      "s1responsable": "Responsable :",
+      "s1responsableVal": "International Fleet Management Support (IFMS)",
+      "s1representant": "Représentant :",
+      "s1representantVal": "M. Okaingni Jean-Yves, Directeur Général",
+      "s1adresse": "Adresse :",
+      "s1adresseVal": "01 BP 13461 Abidjan 01 – Côte d'Ivoire",
+      "s1email": "Email :",
+      "s1emailVal": "contact@ifleet-support.com",
+      "s2title": "2. Données collectées",
+      "s2intro": "Dans le cadre de l'utilisation du site, IFMS peut collecter les données suivantes :",
+      "s2contact": "Formulaire de contact :",
+      "s2contactVal": "nom, prénom, email, téléphone, entreprise, objet du message",
+      "s2audit": "Demande d'audit :",
+      "s2auditVal": "nom complet, poste, email, téléphone, entreprise, taille de flotte, secteur, pays, contexte",
+      "s2demo": "Demande de démonstration :",
+      "s2demoVal": "nom, prénom, email, téléphone, entreprise, taille de flotte, secteur, besoins",
+      "s2noSensitive": "Aucune donnée sensible n'est collectée.",
+      "s3title": "3. Finalités du traitement",
+      "s3intro": "Les données collectées sont utilisées pour :",
+      "s3item1": "Répondre aux demandes de contact et d'information",
+      "s3item2": "Traiter les demandes d'audit et de démonstration",
+      "s3item3": "Assurer le suivi commercial des prospects",
+      "s3item4": "Améliorer les services proposés par IFMS",
+      "s4title": "4. Base légale",
+      "s4p1": "Le traitement des données repose sur le consentement de l'utilisateur, matérialisé par la soumission volontaire des formulaires, ainsi que sur l'intérêt légitime d'IFMS à répondre aux demandes reçues.",
+      "s5title": "5. Destinataires des données",
+      "s5p1": "Les données collectées sont destinées exclusivement à l'équipe IFMS. Elles ne sont ni vendues, ni cédées à des tiers.",
+      "s5p2": "Les données sont stockées sur des serveurs sécurisés fournis par notre hébergeur technique. Des notifications par email sont envoyées à l'équipe IFMS lors de chaque soumission de formulaire.",
+      "s6title": "6. Durée de conservation",
+      "s6p1": "Les données personnelles sont conservées pendant une durée de 24 mois à compter de leur collecte, sauf obligation légale contraire ou demande de suppression de la part de l'utilisateur.",
+      "s7title": "7. Droits des utilisateurs",
+      "s7intro": "Conformément à l'Ordonnance n°2012-293, vous disposez des droits suivants concernant vos données personnelles :",
+      "s7item1": "Droit d'accès à vos données",
+      "s7item2": "Droit de rectification",
+      "s7item3": "Droit de suppression",
+      "s7item4": "Droit d'opposition au traitement",
+      "s7contact": "Pour exercer ces droits, adressez votre demande à :",
+      "s7artci": "Vous pouvez également introduire une réclamation auprès de l'ARTCI (Autorité de Régulation des Télécommunications/TIC de Côte d'Ivoire).",
+      "s8title": "8. Cookies",
+      "s8p1": "Le site ifleet-support.com n'utilise actuellement aucun cookie de tracking, publicitaire ou analytique. Seuls des cookies techniques strictement nécessaires au fonctionnement du site peuvent être utilisés.",
+      "s8p2": "En cas d'évolution, cette politique sera mise à jour et un mécanisme de consentement sera mis en place.",
+      "s9title": "9. Plateformes liées",
+      "s9p1": "Le site IFMS contient des liens vers des plateformes opérées par IFMS : IFMS Skills Academy, IFMS TALENT et Fleet Maintainer Pro. Chaque plateforme dispose de ses propres conditions d'utilisation. L'accès à ces plateformes depuis le site corporate ne transfère aucune donnée personnelle automatiquement.",
+      "s10title": "10. Modification de la politique",
+      "s10p1": "IFMS se réserve le droit de modifier la présente politique de confidentialité à tout moment. Les modifications prennent effet dès leur publication sur le site.",
+      "lastUpdate": "Dernière mise à jour : avril 2025"
+    },
+    "cgu": {
+      "title": "Conditions générales d'utilisation",
+      "intro": "Les présentes conditions générales d'utilisation (CGU) régissent l'accès et l'utilisation du site internet ifleet-support.com, édité par International Fleet Management Support (IFMS). En accédant au site, l'utilisateur accepte sans réserve les présentes CGU.",
+      "s1title": "1. Objet du site",
+      "s1p1": "Le site ifleet-support.com est un site vitrine à vocation commerciale. Il présente les activités, offres de services et expertises d'IFMS dans le domaine du conseil en gestion de flotte et maintenance en Afrique. Il permet également aux visiteurs de soumettre des demandes de contact, d'audit ou de démonstration.",
+      "s2title": "2. Accès au site",
+      "s2p1": "L'accès au site est libre et gratuit. IFMS se réserve le droit de modifier, suspendre ou interrompre l'accès à tout ou partie du site à tout moment, sans préavis ni indemnité.",
+      "s3title": "3. Utilisation des formulaires",
+      "s3p1": "Les formulaires de contact, de demande d'audit et de demande de démonstration sont destinés à un usage professionnel. L'utilisateur s'engage à fournir des informations exactes et à ne pas soumettre de contenu illicite, diffamatoire ou contraire aux bonnes mœurs.",
+      "s3p2": "IFMS se réserve le droit de ne pas donner suite à toute demande jugée abusive ou non conforme.",
+      "s4title": "4. Propriété intellectuelle",
+      "s4p1": "Tous les éléments du site (textes, logos, images, graphismes, vidéos, marques) sont protégés par le droit de la propriété intellectuelle. Toute reproduction ou utilisation non autorisée est interdite.",
+      "s5title": "5. Liens vers des plateformes IFMS",
+      "s5p1": "Le site contient des liens vers des plateformes opérées par IFMS : IFMS Skills Academy, IFMS TALENT et Fleet Maintainer Pro. L'accès et l'utilisation de ces plateformes sont régis par leurs propres conditions.",
+      "s6title": "6. Responsabilité",
+      "s6p1": "IFMS met en œuvre tous les moyens raisonnables pour assurer la disponibilité et la fiabilité du site. Toutefois, IFMS ne saurait être tenu responsable des interruptions, erreurs techniques ou indisponibilités du site, ni des dommages directs ou indirects pouvant résulter de son utilisation.",
+      "s7title": "7. Protection des données",
+      "s7p1": "L'utilisation du site implique le traitement de données personnelles dans les conditions décrites dans notre",
+      "s7link": "Politique de confidentialité",
+      "s8title": "8. Modification des CGU",
+      "s8p1": "IFMS se réserve le droit de modifier les présentes CGU à tout moment. Les modifications prennent effet dès leur publication sur le site. L'utilisation continue du site vaut acceptation des CGU modifiées.",
+      "s9title": "9. Droit applicable et juridiction",
+      "s9p1": "Les présentes CGU sont soumises au droit ivoirien, conformément à la Loi n°2013-450 relative aux transactions électroniques. En cas de litige, et après tentative de résolution amiable, les tribunaux compétents d'Abidjan seront seuls compétents.",
+      "lastUpdate": "Dernière mise à jour : avril 2025"
+    }
+  },
+  "notFound": {
+    "title": "404 - Page non trouvée",
+    "message": "Oups ! La page que vous cherchez n'existe pas.",
+    "backHome": "Retour à l'accueil"
+  },
+  "mentionsLegales": {
+    "title": "Mentions légales",
+    "s1title": "1. Éditeur du site",
+    "s1intro": "Le présent site internet <strong>www.ifleet-support.com</strong> est édité par :",
+    "s1denomination": "Dénomination sociale :",
+    "s1denominationVal": "International Fleet Management Support (IFMS)",
+    "s1forme": "Forme juridique :",
+    "s1formeVal": "SARL",
+    "s1siege": "Siège social :",
+    "s1siegeVal": "Abidjan, Côte d'Ivoire",
+    "s1rccm": "RCCM :",
+    "s1rccmVal": "CI-ABJ-03-2024-B12-01234",
+    "s1idu": "IDU :",
+    "s1iduVal": "CI-2024-0001234A",
+    "s1directeur": "Directeur de la publication :",
+    "s1directeurVal": "M. le Gérant d'IFMS",
+    "s1email": "Email :",
+    "s1emailVal": "contact@ifleet-support.com",
+    "s1tel": "Téléphone :",
+    "s1telVal": "+225 07 08 76 45 26",
+    "s2title": "2. Hébergement",
+    "s2intro": "Le site est hébergé par :",
+    "s2hebergeur": "Hébergeur :",
+    "s2hebergeurVal": "NameHero, Inc.",
+    "s2site": "Site web :",
+    "s3title": "3. Propriété intellectuelle",
+    "s3p1": "L'ensemble du contenu de ce site (textes, images, logos, graphismes, vidéos, icônes) est la propriété exclusive d'IFMS ou de ses partenaires, et est protégé par les lois relatives à la propriété intellectuelle.",
+    "s3p2": "Toute reproduction, représentation, modification ou exploitation non autorisée de tout ou partie du site est interdite.",
+    "s4title": "4. Données personnelles",
+    "s4p1": "Les données personnelles collectées via les formulaires du site sont traitées conformément à la réglementation applicable en Côte d'Ivoire.",
+    "s4p2": "Pour plus de détails, veuillez consulter notre",
+    "s4link": "Politique de confidentialité",
+    "s5title": "5. Cookies",
+    "s5p1": "Le site peut utiliser des cookies à des fins de mesure d'audience et d'amélioration de l'expérience utilisateur.",
+    "s5p2": "L'utilisateur peut configurer son navigateur pour refuser les cookies.",
+    "s6title": "6. Limitation de responsabilité",
+    "s6p1": "IFMS s'efforce de fournir des informations exactes et à jour. Toutefois, elle ne peut garantir l'exactitude, la complétude ou l'actualité des informations publiées sur le site.",
+    "s7title": "7. Droit applicable",
+    "s7p1": "Les présentes mentions légales sont régies par le droit ivoirien. Tout litige sera soumis aux tribunaux compétents d'Abidjan.",
+    "lastUpdate": "Dernière mise à jour : avril 2025"
+  },
+  "privacyPolicy": {
+    "title": "Politique de confidentialité",
+    "intro": "La société International Fleet Management Support (IFMS) attache une importance particulière à la protection de vos données personnelles. Cette politique de confidentialité vous informe sur la manière dont vos données sont collectées, utilisées et protégées lorsque vous utilisez notre site www.ifleet-support.com.",
+    "s1title": "1. Responsable du traitement",
+    "s1responsable": "Responsable :",
+    "s1responsableVal": "International Fleet Management Support (IFMS)",
+    "s1representant": "Représentant légal :",
+    "s1representantVal": "M. le Gérant d'IFMS",
+    "s1adresse": "Adresse :",
+    "s1adresseVal": "Abidjan, Côte d'Ivoire",
+    "s1email": "Email :",
+    "s1emailVal": "contact@ifleet-support.com",
+    "s2title": "2. Données collectées",
+    "s2intro": "Nous collectons les données que vous nous fournissez volontairement via nos formulaires :",
+    "s2contact": "Formulaire de contact :",
+    "s2contactVal": "nom, prénom, email, téléphone, entreprise, message",
+    "s2audit": "Demande d'audit :",
+    "s2auditVal": "nom, email, entreprise, pays, secteur, taille de flotte, contexte",
+    "s2demo": "Demande de démo :",
+    "s2demoVal": "nom, prénom, email, téléphone, entreprise, secteur, taille de flotte, besoins",
+    "s2noSensitive": "Nous ne collectons aucune donnée sensible (origine ethnique, opinions politiques, données de santé, etc.).",
+    "s3title": "3. Finalités du traitement",
+    "s3intro": "Vos données sont utilisées pour :",
+    "s3item1": "Répondre à vos demandes de contact",
+    "s3item2": "Traiter vos demandes d'audit ou de démonstration",
+    "s3item3": "Vous recontacter dans le cadre de nos services",
+    "s3item4": "Améliorer notre site et nos services",
+    "s4title": "4. Base légale",
+    "s4p1": "Le traitement de vos données repose sur votre consentement, donné lors de la soumission d'un formulaire, ainsi que sur notre intérêt légitime à gérer nos activités commerciales.",
+    "s5title": "5. Durée de conservation",
+    "s5p1": "Vos données sont conservées pendant une durée maximale de 3 ans à compter de votre dernière interaction avec IFMS.",
+    "s5p2": "Au-delà de cette période, vos données sont supprimées ou anonymisées.",
+    "s6title": "6. Partage des données",
+    "s6p1": "Vos données ne sont pas vendues ni cédées à des tiers. Elles peuvent être partagées uniquement avec nos prestataires techniques (hébergement, envoi d'emails) dans le cadre strict de l'exécution de nos services.",
+    "s7title": "7. Vos droits",
+    "s7intro": "Conformément à la loi ivoirienne relative à la protection des données personnelles, vous disposez des droits suivants :",
+    "s7item1": "Droit d'accès à vos données",
+    "s7item2": "Droit de rectification",
+    "s7item3": "Droit de suppression",
+    "s7item4": "Droit d'opposition au traitement",
+    "s7contact": "Pour exercer ces droits, contactez-nous à :",
+    "s7artci": "Vous pouvez également adresser une réclamation auprès de l'ARTCI (Autorité de Régulation des Télécommunications de Côte d'Ivoire).",
+    "s8title": "8. Sécurité",
+    "s8p1": "IFMS met en œuvre des mesures techniques et organisationnelles appropriées pour protéger vos données contre tout accès non autorisé, perte ou altération.",
+    "s8p2": "L'accès aux données est limité aux personnes habilitées dans le cadre de leurs fonctions.",
+    "s9title": "9. Cookies",
+    "s9p1": "Le site peut utiliser des cookies à des fins de mesure d'audience. Vous pouvez configurer votre navigateur pour les refuser.",
+    "s10title": "10. Modification de la politique",
+    "s10p1": "IFMS se réserve le droit de modifier cette politique de confidentialité à tout moment. Toute modification sera publiée sur cette page.",
+    "aiTitle": "Assistant IA Relation clients",
+    "aiP1": "Le site IFMS met à disposition un assistant conversationnel basé sur l'intelligence artificielle, dont la finalité est d'orienter les visiteurs vers les services et offres IFMS, à partir d'un corpus d'informations publiques. Cet assistant n'a accès à aucune donnée client, prospect, ou interne au cabinet.",
+    "aiP2": "Données traitées lors de l'utilisation de l'assistant :",
+    "aiList1": "les messages textuels saisis par l'utilisateur ;",
+    "aiList2": "la langue d'interface, français ou anglais ;",
+    "aiList3": "un identifiant de session anonyme, généré aléatoirement et stocké uniquement le temps de la visite ;",
+    "aiList4": "des métadonnées techniques minimales, telles que l'horodatage, le temps de réponse et les codes d'erreur.",
+    "aiP3": "Aucune donnée nominative n'est requise pour utiliser l'assistant. Aucun compte n'est nécessaire. Nous recommandons de ne pas saisir d'informations personnelles, confidentielles ou stratégiques dans le chat.",
+    "aiP4": "Les échanges sont journalisés de façon minimisée, sous forme d'extraits uniquement, à des fins de sécurité, de supervision et d'amélioration du service. Lorsqu'ils sont détectés, les adresses email et numéros de téléphone sont masqués avant journalisation. Les logs détaillés sont conservés 90 jours maximum, puis purgés.",
+    "aiP5": "Les réponses de l'assistant ne constituent en aucun cas une offre commerciale, un devis, un prix ou un engagement contractuel. Pour toute demande officielle, l'utilisateur peut à tout moment contacter un interlocuteur humain via la page Contact.",
+    "aiP6": "Pour améliorer l'expérience de l'assistant conversationnel, nous mesurons des événements d'interface strictement anonymes : ouverture et fermeture de la fenêtre de chat, nombre de messages envoyés sans leur contenu, clics sur les boutons d'action proposés, affichage d'éventuels messages d'erreur, durée approximative de session et page d'ouverture. Ces données ne contiennent ni le texte des messages, ni votre identité, ni vos coordonnées, ni votre adresse IP. Elles sont conservées 90 jours et utilisées exclusivement à des fins d'amélioration du service. Aucune solution d'analytics tierce, telle que Google Analytics, Meta Pixel ou équivalent, n'est utilisée pour ces événements.",
+    "lastUpdate": "Dernière mise à jour : avril 2025"
+  },
+  "cgu": {
+    "title": "Conditions Générales d'Utilisation",
+    "intro": "Les présentes Conditions Générales d'Utilisation (CGU) régissent l'accès et l'utilisation du site internet www.ifleet-support.com, édité par International Fleet Management Support (IFMS).",
+    "s1title": "1. Objet",
+    "s1p1": "Les présentes CGU ont pour objet de définir les conditions d'accès et d'utilisation du site par tout visiteur (ci-après « l'Utilisateur »).",
+    "s2title": "2. Accès au site",
+    "s2p1": "Le site est accessible gratuitement à tout Utilisateur disposant d'un accès à Internet. IFMS se réserve le droit de suspendre ou d'interrompre l'accès au site à tout moment, sans préavis.",
+    "s3title": "3. Propriété intellectuelle",
+    "s3p1": "Tous les contenus présents sur le site (textes, images, logos, vidéos, graphismes) sont protégés par les droits de propriété intellectuelle et sont la propriété exclusive d'IFMS ou de ses partenaires.",
+    "s3p2": "Toute reproduction, distribution ou utilisation non autorisée des contenus est strictement interdite.",
+    "s4title": "4. Utilisation du site",
+    "s4p1": "L'Utilisateur s'engage à utiliser le site de manière conforme à la loi et aux présentes CGU. Il est interdit de tenter d'accéder de manière non autorisée aux systèmes informatiques d'IFMS.",
+    "s5title": "5. Formulaires et données personnelles",
+    "s5p1": "Les formulaires présents sur le site permettent de soumettre des demandes (contact, audit, démonstration). Les données saisies sont traitées conformément à notre Politique de confidentialité.",
+    "s6title": "6. Limitation de responsabilité",
+    "s6p1": "IFMS ne peut être tenue responsable des dommages directs ou indirects résultant de l'utilisation du site, y compris l'indisponibilité temporaire, les erreurs de contenu ou les problèmes techniques.",
+    "s7title": "7. Liens vers la politique de confidentialité",
+    "s7p1": "Pour en savoir plus sur le traitement de vos données, consultez notre",
+    "s7link": "Politique de confidentialité",
+    "s8title": "8. Modification des CGU",
+    "s8p1": "IFMS se réserve le droit de modifier les présentes CGU à tout moment. Les modifications prennent effet dès leur publication sur le site.",
+    "s9title": "9. Droit applicable",
+    "s9p1": "Les présentes CGU sont régies par le droit ivoirien. Tout litige relatif à leur interprétation ou exécution relève de la compétence exclusive des tribunaux d'Abidjan.",
+    "aiTitle": "Assistant IA",
+    "aiP1": "L'assistant conversationnel mis à disposition sur le site est fourni à titre purement informatif et d'orientation. Les réponses générées par l'assistant ne constituent pas une offre commerciale, un devis, un contrat, un avis professionnel personnalisé ou un engagement contractuel de la part d'IFMS.",
+    "aiP2": "IFMS se réserve le droit de modifier, suspendre ou désactiver l'assistant à tout moment, sans préavis. Toute demande officielle doit être formulée via les canaux de contact prévus à cet effet.",
+    "lastUpdate": "Dernière mise à jour : avril 2025"
+  },
+  "contaminationPage": {
+    "hero": {
+      "subtitle": "Fiabilité par la maîtrise des fluides",
+      "title": "Maîtriser la contamination, fiabiliser vos équipements",
+      "description": "60 à 80 % des pannes hydrauliques et moteurs ont une cause invisible : la contamination des fluides. IFMS vous aide à reprendre le contrôle, du diagnostic à la formation des équipes.",
+      "ctaPrimary": "Demander un audit contamination",
+      "ctaSecondary": "Échanger avec un expert"
+    },
+    "problem": {
+      "subtitle": "Le problème invisible",
+      "title": "Ce que la contamination coûte vraiment à votre exploitation",
+      "description": "Particules, eau, dégradation de l'huile : autant de facteurs qui usent prématurément vos composants sans signal d'alerte évident. Les conséquences se voient en bout de chaîne, sur vos coûts et votre disponibilité.",
+      "items": [
+        {
+          "title": "Pannes prématurées",
+          "description": "Pompes, vérins, injecteurs et roulements cèdent avant l'heure à cause d'une huile dégradée ou polluée."
+        },
+        {
+          "title": "Surcoûts maintenance",
+          "description": "Réparations lourdes, pièces remplacées trop tôt, immobilisations imprévues : la facture grimpe sans explication claire."
+        },
+        {
+          "title": "Disponibilité dégradée",
+          "description": "Engins immobilisés au mauvais moment, plannings de production ou de livraison perturbés, productivité en baisse."
+        },
+        {
+          "title": "Durée de vie raccourcie",
+          "description": "Vos équipements stratégiques perdent plusieurs années de service utile faute d'une politique fluides maîtrisée."
+        }
+      ]
+    },
+    "bricks": {
+      "subtitle": "Notre offre en 3 briques",
+      "title": "Audit, analyses et formation : trois leviers complémentaires",
+      "description": "Chaque brique se vend séparément et répond à un besoin précis. Vous pouvez démarrer par celle qui correspond à votre maturité.",
+      "items": [
+        {
+          "tag": "Diagnostic",
+          "title": "Audit de la contamination",
+          "description": "Mission ponctuelle pour identifier les sources de contamination dans votre exploitation : ateliers, stockages, manutention, filtration, pratiques terrain.",
+          "bullets": [
+            "État des lieux ateliers et terrain",
+            "Évaluation des pratiques de manutention et de stockage des huiles",
+            "Mesure du niveau de propreté (codes ISO 4406)",
+            "Plan de remédiation priorisé"
+          ],
+          "cta": "Demander l'audit",
+          "href": "/request-audit"
+        },
+        {
+          "tag": "Service récurrent",
+          "title": "Analyses d'huile",
+          "description": "Prestation vendable à l'engin, à la flotte ou en campagne. Voir l'usure avant la panne et planifier vos vidanges au bon moment.",
+          "bullets": [
+            "Prélèvement encadré sur site",
+            "Analyses laboratoire (particules, eau, viscosité, usure)",
+            "Interprétation IFMS orientée décision",
+            "Suivi dans le temps, alertes et tendances"
+          ],
+          "cta": "Souscrire les analyses",
+          "href": "/contact"
+        },
+        {
+          "tag": "Montée en compétence",
+          "title": "Parcours certifiant",
+          "description": "Formation dédiée aux équipes atelier et terrain pour ancrer durablement la culture de la propreté des fluides.",
+          "bullets": [
+            "Modules pour techniciens, chefs d'atelier et responsables maintenance",
+            "Bonnes pratiques de manutention et de prélèvement",
+            "Lecture et exploitation d'un rapport d'analyse",
+            "Certification délivrée à l'issue du parcours"
+          ],
+          "cta": "Découvrir la formation",
+          "href": "/formation"
+        }
+      ]
+    },
+    "benefits": {
+      "subtitle": "Bénéfices client",
+      "title": "Ce que vous gagnez concrètement",
+      "items": [
+        {
+          "title": "Fiabilité accrue",
+          "description": "Moins de pannes non planifiées sur vos composants critiques."
+        },
+        {
+          "title": "Coûts maîtrisés",
+          "description": "Réparations lourdes évitées, vidanges optimisées au bon moment."
+        },
+        {
+          "title": "Disponibilité préservée",
+          "description": "Vos équipements restent productifs quand vous en avez besoin."
+        },
+        {
+          "title": "Durée de vie prolongée",
+          "description": "Plusieurs années de service utile gagnées sur vos actifs stratégiques."
+        },
+        {
+          "title": "Pratiques renforcées",
+          "description": "Équipes atelier et terrain montées en compétence durablement."
+        }
+      ]
+    },
+    "sectors": {
+      "subtitle": "Secteurs concernés",
+      "title": "Une offre pertinente partout où l'huile fait tourner vos équipements",
+      "description": "Engins lourds, flottes intensives, sites isolés : la maîtrise de la contamination est un levier transverse de fiabilité.",
+      "items": [
+        {
+          "name": "Mines & Carrières",
+          "description": "Engins lourds en environnement très contaminant"
+        },
+        {
+          "name": "BTP",
+          "description": "Chantiers exposés, manutention complexe des fluides"
+        },
+        {
+          "name": "Transport & Logistique",
+          "description": "Flottes intensives, immobilisations critiques"
+        },
+        {
+          "name": "Humanitaire & ONG",
+          "description": "Sites isolés, pièces et huiles à durée de vie maximisée"
+        },
+        {
+          "name": "Industrie",
+          "description": "Lignes de production, hydraulique stationnaire"
+        }
+      ]
+    },
+    "realDeliverables": {
+      "subtitle": "Nos livrables réels",
+      "title": "Une offre concrète, des livrables tangibles",
+      "description": "3 niveaux d'audit, 2 formats d'analyses, 1 parcours certifiant à venir : chaque brique se matérialise par des livrables exploitables sur le terrain.",
+      "audit": {
+        "tag": "Audit contamination",
+        "title": "Rapport d'audit en 3 niveaux",
+        "intro": "Selon votre maturité et la taille de votre flotte, l'audit se décline en trois formats de rapport PDF.",
+        "levels": [
+          {
+            "name": "Essentiel",
+            "format": "Rapport PDF synthétique + scoring contamination",
+            "target": "PME, première approche, site unique"
+          },
+          {
+            "name": "Avancé",
+            "format": "Rapport PDF détaillé + plan d'action priorisé",
+            "target": "Flottes structurées, plusieurs ateliers"
+          },
+          {
+            "name": "Premium",
+            "format": "Rapport PDF complet + roadmap fiabilité + suivi",
+            "target": "Grands comptes, multi-sites, enjeux critiques"
+          }
+        ],
+        "upsellAuditComplet": {
+          "title": "Un besoin plus large ?",
+          "description": "L'audit contamination peut s'intégrer dans une démarche d'audit complet couvrant les 4 piliers de votre performance opérationnelle.",
+          "cta": "Découvrir l'Audit Complet IFMS"
+        }
+      },
+      "analyses": {
+        "tag": "Analyses d'huile",
+        "title": "Deux livrables laboratoire exploitables",
+        "intro": "Les résultats d'analyses sont restitués sous deux formats PDF, selon que vous suivez un engin ou une flotte entière.",
+        "items": [
+          {
+            "name": "Bulletin d'échantillon",
+            "format": "PDF par prélèvement",
+            "description": "Verdict, indicateurs clés et recommandations pour un échantillon donné."
+          },
+          {
+            "name": "Rapport de campagne",
+            "format": "PDF multi-échantillons",
+            "description": "Synthèse consolidée, tendances flotte et arbitrages de maintenance."
+          }
+        ],
+        "ctaRequest": "Demander des analyses d'huile"
+      },
+      "training": {
+        "tag": "Parcours certifiant",
+        "title": "Parcours certifiant Contamination & Analyses d'huile",
+        "description": "Un parcours certifiant dédié sera prochainement disponible via IFMS Skills Academy pour ancrer durablement les bonnes pratiques après l'audit ou les analyses.",
+        "status": "Bientôt disponible",
+        "cta": "Voir l'offre formation"
+      }
+    },
+    "benefits_items_marker": "see items below",
+    "finalCta": {
+      "title": "Identifions ensemble vos points de contamination critiques",
+      "description": "Un échange court suffit pour cadrer la brique la plus utile à votre exploitation : audit, analyses ou formation.",
+      "ctaPrimary": "Demander un audit contamination",
+      "ctaSecondary": "Nous contacter"
+    },
+    "technicalNote": "Nos analyses s'appuient sur des standards reconnus (codes de propreté ISO 4406, indicateurs de viscosité, teneur en eau, marqueurs d'usure TBN/TAN). Tous les résultats sont traduits en décisions opérationnelles : intervalles de vidange, choix de filtration, priorités d'investissement."
+  },
+  "contaminationAnchors": {
+    "mechanical": {
+      "subtitle": "Aller plus loin",
+      "title": "Maîtriser la contamination de vos lubrifiants",
+      "description": "Au-delà des interventions mécaniques, IFMS propose une ligne d'offre dédiée à la maîtrise de la contamination et aux analyses d'huile : un levier direct de fiabilité, de disponibilité et de réduction des pannes pour vos équipements lourds.",
+      "deliverables": "Livrables réels distincts : (1) Audit Contamination — rapport en 3 niveaux (Essentiel / Avancé / Premium) et (2) Analyses d'huile — bulletin d'échantillon et rapport de campagne.",
+      "cta": "Découvrir l'Audit Contamination",
+      "ctaAnalyses": "Voir les Analyses d'huile"
+    },
+    "auditComplet": {
+      "subtitle": "Module spécialisé",
+      "title": "Approfondir avec un audit ciblé de la contamination",
+      "description": "L'Audit Complet couvre les 4 piliers fondamentaux de votre performance opérationnelle. Pour les organisations confrontées à des pannes répétées, à une usure prématurée ou à des coûts de maintenance élevés, IFMS propose un audit spécialisé de la contamination et un programme d'analyses d'huile, en complément ou en approfondissement.",
+      "cta": "Voir l'offre spécialisée Contamination"
+    },
+    "formation": {
+      "subtitle": "Parcours certifiant",
+      "title": "Contamination & Analyses d'huile : monter en compétence",
+      "description": "IFMS Skills Academy déploie un parcours certifiant dédié à la contamination des lubrifiants et à l'interprétation des analyses d'huile. Un prolongement naturel pour les équipes qui souhaitent ancrer durablement les bonnes pratiques après un audit ou un programme d'analyses.",
+      "ctaPrimary": "Découvrir l'offre Contamination",
+      "ctaSecondary": "Accéder à Skills Academy"
+    }
+  },
+  "chat": {
+    "title": "Assistant IFMS",
+    "subtitle": "Orientation publique",
+    "welcome": "Bonjour, je suis l'assistant IFMS. Posez-moi une question sur nos offres, secteurs ou méthodologie.",
+    "disclaimer": "Assistant IA d'orientation — informations publiques uniquement. Ne fournit ni prix, ni devis, ni engagement contractuel. Pour une demande officielle, contactez IFMS.",
+    "placeholder": "Votre question…",
+    "send": "Envoyer",
+    "close": "Fermer",
+    "open": "Ouvrir l'assistant IFMS",
+    "retry": "Réessayer",
+    "reset": "Nouvelle conversation",
+    "loading": "L'assistant rédige…",
+    "cta": {
+      "fallback": "Nous contacter"
+    },
+    "limit": {
+      "messages": "Conversation trop longue. Démarrez-en une nouvelle."
+    },
+    "error": {
+      "invalid": "Requête invalide.",
+      "rate_limit": "Trop de requêtes. Merci de patienter avant de réessayer.",
+      "disabled": "Assistant temporairement indisponible. Merci de nous contacter.",
+      "gateway": "Service momentanément indisponible. Merci de réessayer.",
+      "generic": "Une erreur est survenue. Merci de réessayer."
+    },
+    "privacyLink": "En savoir plus — Politique de confidentialité"
+  }
+}

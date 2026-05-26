@@ -1,0 +1,1 @@
+ALTER TABLE public.certified_auditors ADD COLUMN status text NOT NULL DEFAULT 'active' CHECK (status IN ('active', 'expired', 'suspended'));

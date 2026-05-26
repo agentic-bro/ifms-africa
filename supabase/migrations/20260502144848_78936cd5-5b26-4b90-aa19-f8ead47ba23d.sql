@@ -1,0 +1,1 @@
+UPDATE public.ai_agent_config SET enabled = true, updated_at = now() WHERE agent = 'relation_clients';
